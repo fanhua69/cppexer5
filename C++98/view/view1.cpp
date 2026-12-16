@@ -4,19 +4,26 @@
 //
 //  Created by hua fan on 2024-01-25.
 //
-
 #include <stdio.h>
 #include <vector>
-#include "headers.h"
 #include <ranges>
 #include <algorithm>
 #include <tuple>
 #include <string>
 #include <iomanip>
-
-#include <ranges>
 #include <iostream>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
+using namespace std;
 
 // std::views c++20
 

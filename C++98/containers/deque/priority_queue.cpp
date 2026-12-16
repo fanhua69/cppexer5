@@ -4,17 +4,25 @@
 //
 //  Created by hua fan on 2023-12-17.
 //
-
 #include <stdio.h>
 #include <queue>
 #include <vector>
 #include <iostream>
 #include <string_view>
 #include <map>
-#include "headers_2.h"
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
-
 
 template<typename Adaptor>
 requires (std::ranges::input_range<typename Adaptor::container_type>)

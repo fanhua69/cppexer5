@@ -4,17 +4,26 @@
 //
 //  Created by hua fan on 2024-01-17.
 //
-
 #include <iomanip>
 #include <stdio.h>
-#include "headers.h"
 #include <ranges>
 #include <string_view>
-#include <iomanip>
 #include <iostream>
-#include <ranges>
 #include <string>
-#include <string_view>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 class SomeData
 {

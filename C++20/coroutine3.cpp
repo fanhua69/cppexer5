@@ -4,11 +4,21 @@
 //
 //  Created by hua fan on 2025-10-09.
 //
-
-
-#include "headers_2.h"
 #include <iostream>
 #include <algorithm>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -75,7 +85,6 @@ struct MyAllocator {
     int m_data = 1230;
 };
 
-
 int getlen()
 {
     return 10;
@@ -93,7 +102,6 @@ void ppp(T t, Args ... args)
     if constexpr (sizeof...(args) > 0)
         ppp(args...);
 }
-
 
 template<typename T>
 struct is_vector : std::false_type

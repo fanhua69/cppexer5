@@ -4,14 +4,24 @@
 //
 //  Created by hua fan on 2025-09-11.
 //
-
 #include <iostream>
 #include <vector>
 #include <queue>
 #include <functional>
 #include <thread>
-#include "headers_2.h"
-#include <iostream>
+#include "print.h"
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
 
 using namespace std;
 
@@ -43,7 +53,6 @@ std::vector<int> merge(vector<vector<int>> &arr)
     return res;
 }
 
-    
 void mergesort_main()
 {
     std::vector<int> v1{1,2,3,7,8,9};
@@ -52,5 +61,5 @@ void mergesort_main()
     
     vector<vector<int>> p{v1,v2, v3};
     auto v = merge(p);
-    print(v);
+    printc(v);
 }

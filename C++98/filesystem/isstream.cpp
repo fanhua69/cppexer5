@@ -4,12 +4,23 @@
 //
 //  Created by hua fan on 2025-08-29.
 //
-
-
 #include <iostream>
 #include <fstream>
 #include <string>
 #include <sstream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 

@@ -4,12 +4,25 @@
 //
 //  Created by hua fan on 2023-12-31.
 //
-
 #include <stdio.h>
-
-#include "headers.h"
 #include <mutex>
 #include <condition_variable>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <iostream>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 namespace condition_variable_2
 {
@@ -64,10 +77,6 @@ namespace condition_variable_2
     }
 
 }
-
-#include "headers_2.h"
-#include <iostream>
-using namespace std;
 
 void condition_variable_2_main()
 {

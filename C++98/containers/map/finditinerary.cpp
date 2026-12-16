@@ -4,12 +4,23 @@
 //
 //  Created by hua fan on 2023-09-24.
 //
-
 #include <stdio.h>
 #include <string>
-#include "headers.h"
+#include "print.h"
 #include <algorithm>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <utility>
+#include <unordered_set>
+#include <list>
 
+using namespace std;
 
 vector<string> dfs(map<string,vector<string>> &graph, string src)
 {
@@ -27,7 +38,6 @@ vector<string> dfs(map<string,vector<string>> &graph, string src)
     return r;
 }
 
-
 vector<string> findItinerary(vector<vector<string>> &tickets)
 {
     map<string, vector<string>> graph;
@@ -44,11 +54,13 @@ vector<string> findItinerary(vector<vector<string>> &tickets)
     return dfs(graph, src);
 }
 
-
-
 void findItineraryMain2()
 {
     vector<vector<string>> tickets = {{"JFK","A"}, {"JFK","b"}, {"b", "JFK"}};
     auto a = findItinerary(tickets);
-    print(a);
+    printc(a);
+}
+
+void finditinerary_main()
+{
 }

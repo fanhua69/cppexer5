@@ -4,11 +4,23 @@
 //
 //  Created by hua fan on 2023-09-12.
 //
-
 #include <stdio.h>
+#include "print.h"
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
 
-#include "headers.h"
-
+using namespace std;
 
 void findInMap()
 {
@@ -20,6 +32,10 @@ void findInMap()
 
     cout << n << endl;
 
-    print(m);
+    printc(m);
 
+}
+
+void findInMap_main()
+{
 }

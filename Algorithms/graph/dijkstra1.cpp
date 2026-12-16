@@ -4,15 +4,24 @@
 //
 //  Created by hua fan on 2025-10-07.
 //
-
-
-#include "headers_2.h"
 #include <iostream>
 #include <queue>
 #include <unordered_map>
+#include <vector>
+#include <map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
-
 
 int find_shortest_path(vector<vector<int>> &g, int from, int to)
 {
@@ -31,9 +40,11 @@ int find_shortest_path(vector<vector<int>> &g, int from, int to)
     
     while(distances.size())
     {
-        auto [weight, vertex] = distances.top(); distances.pop();
+        auto [weight, vertex] = distances.top(); 
+        distances.pop();
         
-        if(weight > w[vertex]) continue;
+        if(weight > w[vertex]) 
+            continue;
         
         for(auto &p : m[vertex] )
         {
@@ -48,34 +59,8 @@ int find_shortest_path(vector<vector<int>> &g, int from, int to)
     return w[to];
 }
 
-namespace
-{
-
-class test
-{
-public:
-    void show()
-    {
-        cout << "showing data test" << endl;
-        cout << m_data << endl;
-    };
-    
-    static void showw()
-    {
-        cout << "show static funciton " << endl;
-    }
-    
-    int m_data = 10;
-};
-
-}
-
 void dijkstra1_main()
 {
-    static test a;
-    a.show();
-    a.showw();
-    
     vector<vector<int>> g = {
          {0, 1, 4},
          {0, 2, 1},

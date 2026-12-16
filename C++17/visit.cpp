@@ -4,10 +4,24 @@
 //
 //  Created by hua fan on 2024-02-24.
 //
-
 #include <stdio.h>
-#include "headers.h"
 #include <variant>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 template<class... Ts>
 struct overloaded : Ts...
@@ -29,8 +43,6 @@ struct mystruct getStruct()
 {
     return {1,"swrwer"};
 }
-
-
 
 void visit_main()
 {

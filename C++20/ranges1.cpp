@@ -4,20 +4,32 @@
 //
 //  Created by hua fan on 2025-06-13.
 //
-
-#include "headers_2.h"
 #include <iostream>
 #include <ranges>
 #include <algorithm>
+#include <vector>
+#include "print.h"
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
 
 using namespace std;
+
 using namespace std::ranges;
     
 void ranges1_main()
 {
     std::vector<int> v{1,5, 6, 2,3,4,5};
     std::ranges::sort(v);
-    print(v);
+    printc(v);
     
     auto it = ranges::find(v, 1);
     cout << *it << endl;

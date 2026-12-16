@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/huafan/Exercises/0_cpp/C++11/string_processing/reverse_iterator'
+relocations:     []
+...

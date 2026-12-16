@@ -4,7 +4,6 @@
 //
 //  Created by hua fan on 2024-11-22.
 //
-
 #include <vector>
 #include <iostream>
 #include <list>
@@ -14,12 +13,15 @@
 #include <unordered_set>
 #include <unordered_map>
 #include <iterator>
-
 #include "print.h"
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
 
 using namespace std;
-
-
 
 template <typename ...Ts>
 double sum(Ts ... args)
@@ -64,8 +66,8 @@ void remove_main()
 
 
     unordered_set<int> ss;
-    print(ss.count(1));
-    print("sadfsd", 1, 2, 's',222.222);
+    printc(ss.count(1));
+    printc("sadfsd", 1, 2, 's',222.222);
 
     sum(9,5,3);
 
@@ -86,10 +88,10 @@ void remove_main()
 
     vector<string>::reverse_iterator itr = sss.rbegin();
     vector<string>::reverse_iterator itr2 = sss.rend();
-    print(*itr);
+    printc(*itr);
 
     vector<string>::iterator it3 = std::min_element(sss.begin(), sss.end());
-    print(*it3);
+    printc(*it3);
 
 
 

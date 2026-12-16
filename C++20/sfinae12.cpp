@@ -4,12 +4,23 @@
 //
 //  Created by hua fan on 2025-10-27.
 //
-
-
-#include "headers_2.h"
 #include <iostream>
-using namespace std;
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
+using namespace std;
 
 //template <typename Float,
 //          typename = std::enable_if_t<std::is_floating_point_v<Float>>>

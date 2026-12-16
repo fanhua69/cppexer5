@@ -9,11 +9,19 @@
 #include <unordered_map>
 #include "print.h"
 #include <queue>
-
 #include <iostream>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
 
 using namespace std;
-
 
     pair<int,int> minDis(map<int, int> &dis, int C)
     {
@@ -89,7 +97,6 @@ using namespace std;
 
         return td[K];
     }
-
 
 void minObs_2290_main()
 {

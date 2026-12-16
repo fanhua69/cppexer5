@@ -4,11 +4,24 @@
 //
 //  Created by hua fan on 2025-06-24.
 //
-
-#include "headers_2.h"
 #include <iostream>
+#include <set>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
 using namespace std;
-    
+
 void tie_main()
 {
     int a= 3, b = 4;

@@ -4,7 +4,6 @@
 //
 //  Created by hua fan on 2025-05-30.
 //
-
 #include <iostream>
 #include <thread>
 #include <queue>
@@ -12,6 +11,20 @@
 #include <condition_variable>
 #include <functional>
 #include <atomic>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -124,4 +137,6 @@ int active_object_main3()
     return 0;
 }
 
-
+void ActiveObjectPattern_main()
+{
+}

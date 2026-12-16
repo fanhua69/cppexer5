@@ -4,11 +4,22 @@
 //
 //  Created by hua fan on 2024-12-06.
 //
-
 #include <vector>
 #include <queue>
 #include <utility>
 #include "print.h"
+#include <iostream>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <unordered_set>
+#include <list>
 
 using namespace std;
 
@@ -24,8 +35,6 @@ public:
     const_iterator begin() const { return this->c.begin(); }
     const_iterator end() const { return this->c.end(); }
 };
-
-
 
 int findCheapestPrice(int n, vector<vector<int>>& flights, int src, int dst, int k) {
         vector<vector<pair<int, int>>> graph(n);
@@ -77,12 +86,12 @@ void findCheapestPrice_main()
     int k = 2;
 
     int p = findCheapestPrice(n, f,src, dst, k );
-    print(p);
+    printc(p);
 
     vector<int> v1 = {1,2,3};
     vector<int> v2 = v1;
     vector<pair<int,int>> v3 = {{1,2}, {3,4}, {5,6}, {7,8}};
-    print(v3);
+    printc(v3);
 
     string s = "1234";
     for(auto it = s.begin(); it!=s.end(); it++)

@@ -4,12 +4,23 @@
 //
 //  Created by hua fan on 2025-11-11.
 //
-
-
-#include "headers_2.h"
 #include <iostream>
 #include <span>
 #include <numeric>
+#include <vector>
+#include "print.h"
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
 
 using namespace std;
 
@@ -17,7 +28,7 @@ void modify(std::span<int> &s)
 {
     cout << s.size() << endl;
     cout << s.extent << endl;
-    print(s.subspan(3,5));
+    printc(s.subspan(3,5));
     
 }
 
@@ -31,12 +42,12 @@ void span1_main()
 {
     std::vector<int> v(20,1) ;
     std::iota(v.begin(), v.end(), 1);
-    print(v);
+    printc(v);
     
     std::span <int> s = std::span(v);
-    print(s);
+    printc(s);
     s[1] = 10101;
-    print(s);
+    printc(s);
     
     modify(s);
     

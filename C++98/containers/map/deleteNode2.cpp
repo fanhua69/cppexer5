@@ -4,15 +4,26 @@
 //
 //  Created by hua fan on 2024-05-04.
 //
-
 #include <stdio.h>
 #include <iostream>
 #include <map>
 #include <thread>
 #include <chrono>
 #include <mutex>
+#include <vector>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
+
 using namespace chrono;
 
 std::mutex g_coutm;

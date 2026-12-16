@@ -4,14 +4,25 @@
 //
 //  Created by hua fan on 2024-10-26.
 //
-
-
 #include <iostream>
 #include <algorithm>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <variant>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
-#include <variant>
 template <size_t n, typename... T>
 constexpr std::variant<T...> _tuple_index(const std::tuple<T...>& tpl, size_t i)
 {
@@ -26,12 +37,12 @@ template <typename... T>
 constexpr std::variant<T...> tuple_index(const std::tuple<T...>& tpl, size_t i) {
     return _tuple_index<0>(tpl, i);
 }
+
 template <typename T0, typename ... Ts>
 std::ostream & operator<< (std::ostream & s, std::variant<T0, Ts...> const & v) { 
     std::visit([&](auto && x){ s << x;}, v); 
     return s;
 }
-
 
 int testDecltype()
 {
@@ -41,4 +52,8 @@ int testDecltype()
 
 
     return 0;
+}
+
+void decltype_main()
+{
 }

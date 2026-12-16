@@ -4,21 +4,31 @@
 //
 //  Created by hua fan on 2024-12-20.
 //
-
 #include <iostream>
 #include <mutex>
 #include <thread>
 #include "print.h"
-    #include <stdio.h>
+#include <stdio.h>
 #include <unistd.h>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
 
+using namespace std;
 
 char* msg1 = "hello, world #1";
 char* msg2 = "hello, world #2";
 char* msg3 = "hello, world #3";
 #define MSGSIZE 16
-
-using namespace std;
 
 
 void mutex_1_main()
@@ -32,7 +42,7 @@ void mutex_1_main()
     for(int i = 0; i< 1000;++i)
         mx.unlock();
 
-    print("mutex lock done");
+    printc("mutex lock done");
 
 
 

@@ -4,9 +4,23 @@
 //
 //  Created by hua fan on 2024-02-24.
 //
-
 #include <stdio.h>
-#include "headers.h"
+#include "print.h"
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
+
+using namespace std;
 
 class structbinding
 {
@@ -29,7 +43,6 @@ void foo()
     cout << *arg << endl;
 }
 
-
 template <int>
 void foo()
 {
@@ -39,12 +52,12 @@ void foo()
 void testcpp17()
 {
     cout << "test cpp1 7 " << endl;
-    print("dsafsdf");
+    printc("dsafsdf");
 
     structbinding a{"sdfd", 1123};
     auto [c,b]{a};
-    print(c);
-    print(b);
+    printc(c);
+    printc(b);
 
     foo<&structbinding::a> ();
     foo<&nn> ();

@@ -6,6 +6,19 @@
 //
 #include <vector>
 #include <iostream>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -88,7 +101,6 @@ int kth(vector<int> &a, int af, vector<int> &b, int bf, int k)
     }
 }
 
-
 int kth2(const vector<int>& A, int aStart,
         const vector<int>& B, int bStart,
         int k)
@@ -123,6 +135,7 @@ int kth2(const vector<int>& A, int aStart,
         return kth2(A, aStart, B, bStart + k/2, k - k/2);
     }
 }
+
 int solve2_optimized(vector<int>& A, vector<int>& B, int k)
 {
     return kth(A, 0, B, 0, k);

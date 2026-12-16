@@ -4,19 +4,24 @@
 //
 //  Created by hua fan on 2025-09-12.
 //
-
 #include <iostream>
 #include <vector>
 #include <algorithm>
-#include "headers_2.h"
-#include <iostream>
-using namespace std;
-    
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
-#include "headers_2.h"
-#include <iostream>
 using namespace std;
-    
+
 void find_end1_main()
 {
     std::vector<int> v{1,2,2,2,2,3,4,5};

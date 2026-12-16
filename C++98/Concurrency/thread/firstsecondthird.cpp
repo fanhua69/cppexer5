@@ -4,16 +4,27 @@
 //
 //  Created by hua fan on 2024-12-13.
 //
-
 #include <functional>
 #include <utility>
 #include <iostream>
 #include <atomic>
 #include <condition_variable>
 #include <thread>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
-
 
 std::condition_variable cv_first;
 std::mutex mt;

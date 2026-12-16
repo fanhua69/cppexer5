@@ -4,11 +4,23 @@
 //
 //  Created by hua fan on 2023-08-10.
 //
-
 #include <stdio.h>
-#include "headers.h"
 #include <unordered_set>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include "print.h"
+#include <list>
 
+using namespace std;
 
 string findLongestSubString(const string &s)
 {
@@ -55,7 +67,7 @@ string findLongestSubString(const string &s)
     return s.substr(longestStart, longestEnd - longestStart + 1);
 }
 
-void findLongestSubstringMain()
+void findSubString_main()
 {
     string s = "12312345";
     cout << findLongestSubString(s) << endl;
@@ -76,3 +88,4 @@ void findLongestSubstringMain()
     cout << findLongestSubString(s) << endl;
 
 }
+

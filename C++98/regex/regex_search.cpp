@@ -4,10 +4,24 @@
 //
 //  Created by hua fan on 2024-02-11.
 //
-
 #include <stdio.h>
-#include "headers.h"
+#include "print.h"
 #include <regex>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
+
+using namespace std;
 
 namespace regex
 {
@@ -16,7 +30,7 @@ struct testOrder
 {
 //    testOrder() {};
     virtual void testv(){};
-    void test(){print("sdafsdf");};
+    void test(){printc("sdafsdf");};
     static int i;
 };
 
@@ -39,7 +53,7 @@ void regex_search_main()
     else
     {
         cout << "not found" << endl;
-        print("not fouen");
+        printc("not fouen");
     }
 
     std::shared_ptr<testOrder> p = make_shared<testOrder>();

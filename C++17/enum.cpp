@@ -4,10 +4,24 @@
 //
 //  Created by hua fan on 2024-02-24.
 //
-
 #include <stdio.h>
-#include "headers.h"
 #include <variant>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 enum MyEnum : char
 {
@@ -16,14 +30,12 @@ enum MyEnum : char
     value3 = 3
 };
 
-
 enum class MyEnum2: char
 {
     value = 1,
     value2 = 2,
     value3 = 3
 };
-
 
 MyEnum me{3};
 
@@ -47,6 +59,7 @@ void enum_main()
     {
         cout << tmp[0] << endl;
     }
+
     else
     {
         cout << "no con" << endl;

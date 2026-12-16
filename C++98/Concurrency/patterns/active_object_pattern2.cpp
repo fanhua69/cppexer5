@@ -4,17 +4,26 @@
 //
 //  Created by hua fan on 2024-12-31.
 //
-
-
-
 #include <queue>
 #include <thread>
 #include <mutex>
 #include <chrono>
 #include <functional>
-#include <queue>
 #include <iostream>
 #include <future>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -102,7 +111,6 @@ private:
     std::thread thread_;
 };
 
-
 int add_2(int a, int b)
 {
     this_thread::sleep_for(1s);
@@ -140,3 +148,6 @@ void ActiveObjectMain2()
     cout << v1.size() << endl;
 }
 
+void active_object_pattern2_main()
+{
+}

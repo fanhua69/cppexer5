@@ -4,10 +4,23 @@
 //
 //  Created by hua fan on 2023-08-10.
 //
-
 #include <stdio.h>
-#include "headers.h"
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
+using namespace std;
 
 int help(const vector<vector<bool>> &matrix, int tr, int tc, int r, int c)
 {
@@ -25,7 +38,7 @@ int getRouteCount(const vector<vector<bool>> & matrix)
     return help(matrix, matrix.size(), matrix[0].size(), 0,0);
 }
 
-void matrixMain()
+void matrix_main()
 {
     vector<vector<bool>> a{{true, true, true},
                            {true, true, true},
@@ -33,3 +46,4 @@ void matrixMain()
 
     cout << getRouteCount(a) << endl;
 }
+

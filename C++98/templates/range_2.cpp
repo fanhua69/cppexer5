@@ -4,18 +4,31 @@
 //
 //  Created by hua fan on 2024-01-18.
 //
-
 #include <stdio.h>
-
 #include <iostream>
 #include <ranges>
 #include <vector>
- 
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
+
 template<typename T>
 struct range_t : private T
 {
     using T::begin, T::end;
 };
+
 static_assert(std::ranges::range<range_t<std::vector<int>>>);
  
 template<typename T>
@@ -23,6 +36,7 @@ struct scalar_t
 {
     T t {}; /* no begin/end */
 };
+
 static_assert(not std::ranges::range<scalar_t<int>>);
  
 void range_2_main()

@@ -4,10 +4,24 @@
 //
 //  Created by hua fan on 2024-01-01.
 //
-
 #include <stdio.h>
-#include "headers.h"
 #include <mutex>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 template <typename T>
 class lock_free_stack
@@ -35,4 +49,6 @@ public:
     }
 };
 
-
+void compare_exchange_weak_main()
+{
+}

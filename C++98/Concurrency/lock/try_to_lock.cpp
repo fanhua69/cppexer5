@@ -4,13 +4,25 @@
 //
 //  Created by hua fan on 2023-12-31.
 //
-
 #include <stdio.h>
 #include <mutex>
 #include <chrono>
 #include <list>
 #include <thread>
 #include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+
+using namespace std;
 
 static std::mutex g_mutex;
 static std::list<int> g_list;

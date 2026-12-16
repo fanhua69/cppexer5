@@ -4,13 +4,24 @@
 //
 //  Created by hua fan on 2025-10-01.
 //
-
-
-#include "headers_2.h"
 #include <iostream>
 #include <functional>
 #include <mutex>
 #include <semaphore>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -29,8 +40,6 @@ public:
 std::mutex mt, mt2;
 std::counting_semaphore<3> sem(3);
 }
-
-
 
 void function1_main()
 {

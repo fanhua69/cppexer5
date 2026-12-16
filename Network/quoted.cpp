@@ -4,13 +4,25 @@
 //
 //  Created by hua fan on 2024-04-01.
 //
-
 #include <stdio.h>
-
 #include <iomanip>
 #include <iostream>
 #include <sstream>
-#include "headers.h"
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 void default_delimiter()
 {
@@ -47,4 +59,8 @@ void quoted_main_2()
 {
 default_delimiter();
 custom_delimiter();
+}
+
+void Network_quoted_main()
+{
 }

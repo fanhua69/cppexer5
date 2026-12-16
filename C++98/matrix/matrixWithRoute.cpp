@@ -4,10 +4,23 @@
 //
 //  Created by hua fan on 2023-08-13.
 //
-
 #include <stdio.h>
-#include "headers.h"
+#include "print.h"
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
 
+using namespace std;
 
 vector<vector<pair<int,int>>>
 getRoutes( const vector<vector<bool>> &matrix,
@@ -40,9 +53,7 @@ getRoutes( const vector<vector<bool>> &matrix,
     return rs;
 }
 
-
-
-void matrixWithRouteMain()
+void matrixWithRoute_main()
 {
     vector<vector<bool>> a{{true, true, true},
                            {true, false, true},
@@ -52,15 +63,16 @@ void matrixWithRouteMain()
     vector<vector<pair<int,int>>> result =
         getRoutes(a, r, 0, 0 ,a.size(), a[0].size());
 
-    print(result);
+    printc(result);
     cout << endl;
 
 
     vector<pair<int,int>> v{{1,2},{2,3},{3,4}};
-    print(v);
+    printc(v);
 
     cout << endl;
 
     vector<vector<int>> v2{{1,2},{2,3},{3,4}};
-    print(v2);
+    printc(v2);
 }
+

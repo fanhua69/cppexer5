@@ -4,14 +4,25 @@
 //
 //  Created by hua fan on 2025-07-21.
 //
-
-#include "headers_2.h"
 #include <iostream>
 #include <iterator>
 #include <algorithm>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
-    
+
 void inserter_main()
 {
     vector<int> v {1,2,3,4,5};
@@ -66,7 +77,6 @@ void inserter_main()
     
     vector<int> v9(v.size());
     std::transform(v.begin(), v.end(), v8.begin(), v9.begin(), [](int x, int y ) { return x * y;});
-    print(v9);
     
     vector<int> v10 (v.size());
     

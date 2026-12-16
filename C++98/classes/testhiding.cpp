@@ -4,9 +4,22 @@
 //
 //  Created by hua fan on 2025-11-10.
 //
-
 #include <iostream>
 #include <variant>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -54,11 +67,6 @@ public:
 
 }
 
-
-#include "headers_2.h"
-#include <iostream>
-using namespace std;
-
 void testhiding_main()
 {
     Derived d;
@@ -83,4 +91,5 @@ void testhiding_main()
     {
         cout << *p << endl;
     }
+
 }

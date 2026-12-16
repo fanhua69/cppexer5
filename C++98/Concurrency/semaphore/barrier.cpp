@@ -4,7 +4,6 @@
 //
 //  Created by hua fan on 2024-01-04.
 //
-
 #include <stdio.h>
 #include <iostream>
 #include <barrier>
@@ -12,6 +11,19 @@
 #include <string>
 #include <thread>
 #include <chrono>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <deque>
+#include <stack>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 static std::barrier workDone(4);
 static std::mutex coutMutex;

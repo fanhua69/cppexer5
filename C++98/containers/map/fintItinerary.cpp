@@ -4,10 +4,23 @@
 //
 //  Created by hua fan on 2023-09-23.
 //
-
 #include <stdio.h>
-#include "headers.h"
+#include "print.h"
 #include <algorithm>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
+
+using namespace std;
 
 class Solution {
 public:
@@ -39,7 +52,7 @@ private:
     void visit(const string &src)
     {
         auto &dests = trips_[src];
-        print(dests);
+        printc(dests);
 
         while(!dests.empty())
         {
@@ -51,11 +64,12 @@ private:
     }
 };
 
-void findItineraryMain()
+void fintItinerary_main()
 {
     Solution a;
     vector <vector<string>> tickets = {{"A","B"}, {"A", "C"}, {"C","A"}};
     vector<string> r = a.findItinerary(tickets);
-    print(r);
+    printc(r);
 
 }
+

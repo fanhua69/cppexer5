@@ -4,11 +4,21 @@
 //
 //  Created by hua fan on 2024-12-22.
 //
-
 #include <string>
 #include <iostream>
 #include <vector>
-#include "headers.h"
+#include "print.h"
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <utility>
+#include <unordered_set>
+#include <list>
 
 using namespace std;
 
@@ -135,8 +145,8 @@ string mancher(const string& os)
         }
     }
     
-    print(s);
-    print(pl);
+    printc(s);
+    printc(pl);
     
     auto it = std::max_element(pl.begin(), pl.end());
     int mpl = *it;

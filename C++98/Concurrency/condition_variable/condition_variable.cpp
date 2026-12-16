@@ -4,12 +4,26 @@
 //
 //  Created by hua fan on 2023-12-31.
 //
-
 #include <stdio.h>
-#include "headers.h"
 #include <condition_variable>
 #include <thread>
 #include <mutex>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 std::deque<int> q;
 std::mutex g_mutex;

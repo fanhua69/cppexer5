@@ -4,14 +4,23 @@
 //
 //  Created by hua fan on 2024-11-23.
 //
-
-
 #include <string>
 #include <vector>
 #include <set>
+#include <iostream>
+#include <map>
+#include <unordered_map>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
-
 
 string longestSubString;
 
@@ -44,4 +53,8 @@ string findLongestSubString(string &s)
 
     return string(b,e);
 
+}
+
+void findLongestSubstring_main()
+{
 }

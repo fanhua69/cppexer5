@@ -4,8 +4,6 @@
 //
 //  Created by hua fan on 2025-01-08.
 //
-
-
 #include <vector>
 #include <iostream>
 #include <map>
@@ -18,8 +16,17 @@
 #include <print>
 #include <chrono>
 #include <list>
+#include <set>
+#include <stdio.h>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
 
 using namespace std;
+
 using namespace std::chrono_literals;
 
 class ParentClass
@@ -129,7 +136,6 @@ public:
     }
 };
 
-
 template <typename T>
 void TestT(T t)
 {
@@ -151,7 +157,7 @@ string trim(string s)
     return v;
 }
 
-void DemoMain()
+void NCRTest_main()
 {
     std::bitset<16> ss("00000000");
     std::bitset<16> ss2("00000100");
@@ -166,15 +172,3 @@ void DemoMain()
 
 }
 
-
-
-
-
-
-#include "headers_2.h"
-#include <iostream>
-using namespace std;
-
-void NCRTest_main()
-{
-}

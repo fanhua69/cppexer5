@@ -4,14 +4,26 @@
 //
 //  Created by hua fan on 2024-01-28.
 //
-
 #include <stdio.h>
 #include <random>
 #include <time.h>
-#include "headers.h"
 #include <algorithm>
 #include <functional>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
+using namespace std;
 
 // https://blog.csdn.net/weixin_43919932/article/details/119994136
 

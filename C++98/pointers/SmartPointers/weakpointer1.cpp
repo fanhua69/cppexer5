@@ -4,13 +4,26 @@
 //
 //  Created by hua fan on 2023-11-10.
 //
-
 #include <stdio.h>
 #include <iostream>
 #include <memory>
-#include "headers.h"
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
-void weakPointerMain()
+using namespace std;
+
+void weakpointer1_main()
 {
     std::shared_ptr<int> sptr;
 
@@ -36,3 +49,4 @@ void weakPointerMain()
     else
         cout << "weak2 is expired " << endl;
 }
+

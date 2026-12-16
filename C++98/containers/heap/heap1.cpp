@@ -4,11 +4,21 @@
 //
 //  Created by hua fan on 2024-11-30.
 //
-
-
 #include <vector>
 #include <iostream>
 #include "print.h"
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
 
 using namespace std;
 
@@ -85,8 +95,6 @@ class heap
         vector<int> m_data;
 };
 
-
-
 void heap_1_main()
 {
     heap h;
@@ -96,12 +104,12 @@ void heap_1_main()
 
     h.heapify(0);
 
-    print(h.m_data);
+    printc(h.m_data);
 
     while(h.m_data.size())
     {
         int d = h.peek(); h.pop();
-        print(d);
+        printc(d);
     }
 
 }

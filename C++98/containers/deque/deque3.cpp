@@ -4,14 +4,22 @@
 //
 //  Created by hua fan on 2025-09-19.
 //
-
-
-#include "headers_2.h"
 #include <iostream>
 #include <deque>
 #include <algorithm>
 #include <queue>
-
+#include "print.h"
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <chrono>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
 
 using namespace std;
 
@@ -25,21 +33,19 @@ void deque3_main()
     q.emplace_front(3);
     q.emplace_back(4);
     
-    print(q);
     
     std::sort(q.begin(), q.end());
-    print(q);
     
     auto it = std::find(q.begin(), q.end(), 11232);
     if(it != q.end())
         cout << *it << endl;
     else
-        print("Not found");
+        printc("Not found");
     
     auto n = std::count(q.begin(), q.end(), 2);
     cout << n << endl;
     
     std::copy_backward(q.begin(), q.begin() + 3, q.end());
-    print(q);
+
     
 }

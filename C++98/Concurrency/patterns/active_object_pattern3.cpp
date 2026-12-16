@@ -4,7 +4,6 @@
 //
 //  Created by hua fan on 2025-01-01.
 //
-
 #include <iostream>
 #include <mutex>
 #include <condition_variable>
@@ -13,9 +12,21 @@
 #include <functional>
 #include <future>
 #include <utility>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
-
 
 class ActiveObjectQueue3
 {
@@ -103,7 +114,6 @@ public:
         bool done_;
         std::thread thread_;
 };
-
 
 int add_3(int a, int b)
 {

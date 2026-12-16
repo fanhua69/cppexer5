@@ -4,17 +4,29 @@
 //
 //  Created by hua fan on 2024-01-08.
 //
-
 #include <stdio.h>
-
 #include <future>
 #include <chrono>
-#include "headers.h"
 #include <thread>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 bool is_prime(int x)
 {
-    std::this_thread::sleep_for(milliseconds(5000));
+    std::this_thread::sleep_for(std::chrono::milliseconds(5000));
 
     for (int i = 2; i < x ; ++i)
     {
@@ -24,7 +36,6 @@ bool is_prime(int x)
 
     return true;
 }
-
 
 void future_main()
 {

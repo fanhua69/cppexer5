@@ -4,14 +4,24 @@
 //
 //  Created by hua fan on 2025-10-29.
 //
-
-
-#include "headers_2.h"
 #include <iostream>
 #include <cctype>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
 using namespace std;
-
-
 
 // Helper: read a number starting at s[pos], update pos to the next char after the number
 int readNumber(const string &s, size_t &pos)
@@ -87,7 +97,6 @@ bool check (string &s1, size_t pos1, string &s2, size_t pos2)
     
     return true;
 }
-
 
 int readNumber2(const string &s, size_t &pos)
 {
@@ -165,7 +174,6 @@ bool matchStrings2(const string&s1, const string &s2)
     
     return rest1 == rest2;
 }
-
 
 void compare_ocr_main()
 {

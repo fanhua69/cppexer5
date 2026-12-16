@@ -4,10 +4,23 @@
 //
 //  Created by hua fan on 2023-09-03.
 //
-
 #include <stdio.h>
-#include "headers.h"
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
+using namespace std;
 
 class A
 {
@@ -47,4 +60,8 @@ void stringcon()
     strcpy(&pn[strlen(ps1)], ps2);
     cout << pn << endl;
 
+}
+
+void stringcat_main()
+{
 }

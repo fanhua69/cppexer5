@@ -4,12 +4,23 @@
 //
 //  Created by hua fan on 2025-11-27.
 //
-
-
-#include "headers_2.h"
 #include <iostream>
 #include <functional>
 #include <queue>
+#include <stack>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -181,7 +192,6 @@ vector<vector<int>> tarjan3(vector<vector<int>> &g)
 
 }
 
-
 void tarjan_main()
 {
     vector<vector<int>> graph = {
@@ -246,6 +256,6 @@ void tarjan_main()
     };
     
     
-    print(tarjan(counterexample));
+    tarjan(counterexample);
 
 }

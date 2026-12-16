@@ -4,9 +4,7 @@
 //
 //  Created by hua fan on 2023-11-12.
 //
-
 #include <stdio.h>
-#include "headers.h"
 #include <memory>
 #include <list>
 #include <sstream>
@@ -17,9 +15,22 @@
 #include <cassert>
 #include <cstddef>
 #include <iostream>
-#include <memory>
 #include <stdlib.h>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <queue>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
 
+using namespace std;
 
 class A
 {
@@ -93,9 +104,7 @@ B getb()
     return B("test get b");
 }
 
-#include <queue>
-
-void uniquePointerMain()
+void uniqueptr1_main()
 {
 
     string  *p = (string*)malloc(sizeof(string)*10);
@@ -104,7 +113,6 @@ void uniquePointerMain()
     {
         new (p + i) string("sfsdf" + to_string(i)) ;
     }
-
 
     for(int i = 0; i< 10; i++)
     {
@@ -126,3 +134,4 @@ void uniquePointerMain()
 //    cout << *p1 << endl; // crash
     cout << *p2 << endl;
 }
+

@@ -4,12 +4,23 @@
 //
 //  Created by hua fan on 2024-01-28.
 //
-
 #include <stdio.h>
 #include <condition_variable>
 #include <chrono>
 #include <thread>
 #include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -57,7 +68,6 @@ void cond_thread3()
     cond3.wait(lock);
     cout << "Thread 3 got notification  3 " << endl;
 }
-
 
 void cond3_main()
 {

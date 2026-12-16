@@ -4,11 +4,24 @@
 //
 //  Created by hua fan on 2024-02-01.
 //
-
 #include <stdio.h>
 #include <tuple>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
-#include "headers.h"
+using namespace std;
 
 auto get_student(int id)
 {

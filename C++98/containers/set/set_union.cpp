@@ -4,12 +4,24 @@
 //
 //  Created by hua fan on 2023-08-13.
 //
-
 #include <stdio.h>
-#include "headers.h"
+#include "print.h"
 #include <algorithm>
 #include <iterator>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
 
+using namespace std;
 
 void set_union_test()
 {
@@ -25,7 +37,7 @@ void set_union_test()
     std::copy(a.begin(), a.end(), std::back_inserter(d));
     std::copy(b.begin(), b.end(), std::back_inserter(d));
 
-    print(d);
+    printc(d);
 
 
     vector<int> e;
@@ -33,12 +45,16 @@ void set_union_test()
     std::copy(a.begin(), a.end(), e.begin());
     std::copy(b.begin(), b.end(), e.begin());
 
-    print(e);
+    printc(e);
 
     vector<int> f;
     f.insert(f.begin(), a.begin(), a.end());
     f.insert(f.begin(), b.begin(), b.end());
 
-    print(f);
+    printc(f);
 
+}
+
+void set_union_main()
+{
 }

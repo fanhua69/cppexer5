@@ -10,6 +10,18 @@
 #include <sstream>
 #include <map>
 #include <any>
+#include <vector>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -43,4 +55,8 @@ void random_main_2()
 
 
 
+}
+
+void C__98_random_random_main()
+{
 }

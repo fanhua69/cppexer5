@@ -4,9 +4,23 @@
 //
 //  Created by hua fan on 2024-02-21.
 //
-
 #include <stdio.h>
-#include "headers.h"
+#include "print.h"
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
+
+using namespace std;
 
 class emplace_test
 {
@@ -20,13 +34,13 @@ public:
     emplace_test(const emplace_test &other) : num(other.num)
     {
         cout << num << endl;
-        print("copy constructor...");
+        printc("copy constructor...");
     }
 
     emplace_test(emplace_test &&other) : num(other.num)
     {
         cout << num << endl;
-        print("move copy constructor...");
+        printc("move copy constructor...");
     }
 
     int num;
@@ -34,13 +48,13 @@ public:
 
 void emplace_back_main()
 {
-    print("=====================");
-    print("emplace_back");
+    printc("=====================");
+    printc("emplace_back");
     vector<emplace_test> v;
     v.emplace_back(3);
 
-    print("=====================");
-    print("push_back");
+    printc("=====================");
+    printc("push_back");
     vector<emplace_test> v2;
     v2.push_back(2);
 
@@ -49,11 +63,11 @@ void emplace_back_main()
 
     demo1.emplace(demo1.end(), 3);
     demo1.insert(demo1.begin()+1,  demo2.begin(), demo2.end());
-    print(demo1);
+    printc(demo1);
 
 
     cout << endl;
     demo1.erase(std::remove(demo1.begin(), demo1.end(), 3),demo1.end());
-    print(demo1);
+    printc(demo1);
 
 }

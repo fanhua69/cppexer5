@@ -4,10 +4,21 @@
 //
 //  Created by hua fan on 2025-11-25.
 //
-
 #include <iostream>
 #include <vector>
 #include <algorithm> // for std::swap
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -59,7 +70,7 @@ void quicksort(vector<int>& arr, int low, int high) {
 }
 
 // ---------------- 主函数测试 ----------------
-int quicksort2main() {
+int quicksort2_main() {
     vector<int> arr = {3, 6, 8, 10, 1, 2, 1, 5};
     
     cout << "原数组: ";
@@ -74,3 +85,4 @@ int quicksort2main() {
 
     return 0;
 }
+

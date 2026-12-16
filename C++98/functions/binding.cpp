@@ -4,18 +4,30 @@
 //
 //  Created by hua fan on 2023-12-31.
 //
-
 #include <stdio.h>
-#include "headers.h"
 #include <functional>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
+using namespace std;
 
 static double func(int a, float b, double c, string d)
 {
     cout << "in function: " << d << endl;
     return a + b + c;
 }
-
 
 static void func2(int &a, int &b)
 {
@@ -26,7 +38,6 @@ static void func2(int &a, int &b)
      std::cout << "b: " << &b << ", " << b << std::endl;
 
 }
-
 
 void binding_main()
 {

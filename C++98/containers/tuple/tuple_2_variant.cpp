@@ -4,10 +4,24 @@
 //
 //  Created by hua fan on 2024-02-01.
 //
-
 #include <stdio.h>
-#include "headers.h"
 #include "variant"
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 // https://changkun.de/modern-cpp/zh-cn/04-containers/#4-2-%E6%97%A0%E5%BA%8F%E5%AE%B9%E5%99%A8
 //运行期索引
@@ -36,7 +50,6 @@ std::ostream & operator << (std::ostream &s, std::variant<T0, Ts...> const &v)
     std::visit([&](auto && x) { s << x; }, v);
     return s;
 }
-
 
 void tuple_2_main()
 {

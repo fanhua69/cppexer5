@@ -4,13 +4,24 @@
 //
 //  Created by hua fan on 2025-07-22.
 //
-
-#include "headers_2.h"
 #include <iostream>
 #include <algorithm>
+#include <vector>
+#include "print.h"
+#include <list>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
 
 using namespace std;
-    
+
 void non_modifiers_main()
 {
     vector<int> v{1,2,3,3,4,5,6,7,8,9,1,2,2,2,3,3};
@@ -19,7 +30,7 @@ void non_modifiers_main()
     
     vector<int> v2{1,2,3,3,4,5,6,7,8,9,1,2,2,2,3};
     bool b = std::equal(v.begin(), v.end(), v2.begin(), v2.end());
-    print(b);
+    printc(b);
     
     auto it = std::find(v.begin(), v.end(), 3);
     cout << *it << endl;
@@ -31,7 +42,7 @@ void non_modifiers_main()
     cout << *it3 << ", " << it3 - v.begin() << endl;
     
     for_each(v.begin(), v.end(), [](int &x) {x*=2;});
-    print(v);
+    printc(v);
     
     auto it5 = std::mismatch(v.begin(), v.end(), v2.begin(), v2.end());
     if(it5.first  != v.end() && it5.second != v2.end())
@@ -42,8 +53,8 @@ void non_modifiers_main()
         cout << "all below 100" << endl;
     }
     
-    print(v);
-    print(v2);
+    printc(v);
+    printc(v2);
     auto it6 = std::search(v.begin(), v.end(), v2.begin(), v2.begin() + 2);
     if(it6!=v.end())
         cout << *it6 << endl;
@@ -51,7 +62,7 @@ void non_modifiers_main()
         cout << "not found " << endl;
     
     bool b2 = std::lexicographical_compare(v.begin(), v.end(), v2.begin(), v2.begin() + 2);
-    print(b2);
+    printc(b2);
     
     //bool b3 = std::lexicographical_compare3way(v.begin(), v.end(), v2.begin(), v2.end());
     //print(b3);

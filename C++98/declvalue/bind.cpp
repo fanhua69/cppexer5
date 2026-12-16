@@ -4,9 +4,7 @@
 //
 //  Created by hua fan on 2024-11-23.
 //
-
 #include <vector>
-
 #include <iostream>
 #include <set>
 #include <functional>
@@ -16,37 +14,45 @@
 #include <random>
 #include <map>
 #include <numeric>
+#include <unordered_map>
+#include <stdio.h>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <unordered_set>
+#include <list>
 
 using namespace std;
 
-
-void bindMain()
+void bind_main()
 {
     string s1 = "abcccde";
     string s2 = "abcde";
     int n = count(s1.begin(), s1.end(), 'c');
-    print(n);
+    printc(n);
     n = count_if(s1.begin(), s1.end(), [](char c) { return c < 'e';});
-    print(n);
+    printc(n);
 
     string::iterator it = std::search_n(s1.begin(), s1.end(), 2, 'c');
 
     cout << *it<< endl;
     s1.erase(it, it+4);
-    print(s1);
+    printc(s1);
     s1.insert(it, 3, 'x');
-    print(s1);
+    printc(s1);
 
     vector<int> v;
     v.insert(v.begin(), 2, 1234);
-    print(v);
+    printc(v);
 
     v.erase(v.begin(), v.begin()+1);
-    print(v);
+    printc(v);
 
     s1.replace(1, 2 , 3, 'c');
-    print(s1);
+    printc(s1);
 
 
 
 }
+

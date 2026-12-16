@@ -4,11 +4,23 @@
 //
 //  Created by hua fan on 2024-01-01.
 //
-
 #include <stdio.h>
 #include <chrono>
-#include "headers.h"
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
+using namespace std;
 
 static void foo()
 {
@@ -24,8 +36,8 @@ void duration_test_2_main()
     foo();
     std::chrono::time_point p2 = std::chrono::steady_clock::now();
 
-    duration<double, micro> d1 = p2 - p1;
-    duration<double, milli> d2 = p2 - p1;
+    std::chrono::duration<double, micro> d1 = p2 - p1;
+    std::chrono::duration<double, milli> d2 = p2 - p1;
     std::chrono::seconds s1 = std::chrono::duration_cast<std::chrono::seconds> (p2-p1); // cannot convert to int , s1 is int;
 
     cout << typeid(d1).name() << endl;

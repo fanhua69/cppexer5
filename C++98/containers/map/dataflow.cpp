@@ -4,12 +4,25 @@
 //
 //  Created by hua fan on 2023-08-25.
 //
-
 #include <stdio.h>
-#include "headers.h"
 #include <chrono>
 #include <memory>
 #include <thread>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 using namespace std::chrono;
 
@@ -39,7 +52,6 @@ public:
         cout << "destructed: " << _data << endl;
     }
 };
-
 
 class datalist
 {
@@ -117,7 +129,7 @@ void printList(datalist &dl)
     cout << endl;
 }
 
-void dataflowMain()
+void dataflow_main()
 {
     datalist dl;
     dl.addnode(1,1);
@@ -138,3 +150,4 @@ void dataflowMain()
         printList(dl);
     }
 }
+

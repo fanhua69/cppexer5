@@ -4,12 +4,23 @@
 //
 //  Created by hua fan on 2024-02-11.
 //
-
 #include <stdio.h>
 #include <list>
 #include <algorithm>
 #include "print.h"
 #include <vector>
+#include <iostream>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+
+using namespace std;
 
 void list_sort_main()
 {
@@ -46,8 +57,8 @@ void list_sort_main()
 
     tuple <int,int,int> v {1,2,3};
     auto [v1, v2 ,v3] = v;
-    print(v1,v2,v3);
+    printc(v1,v2,v3);
 
 
-    print(s2);
+    printc(s2);
 }

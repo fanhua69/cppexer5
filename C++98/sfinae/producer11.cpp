@@ -4,16 +4,26 @@
 //
 //  Created by hua fan on 2025-10-24.
 //
-
-
-#include "headers_2.h"
 #include <iostream>
 #include <mutex>
 #include <condition_variable>
 #include <thread>
+#include <vector>
+#include "print.h"
+#include <list>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
 
 using namespace std;
-
 
 namespace
 {

@@ -4,12 +4,25 @@
 //
 //  Created by hua fan on 2024-02-26.
 //
-
 #include <stdio.h>
-#include "headers.h"
+#include "print.h"
 #include <coroutine>
 #include <iostream>
- 
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
+
+using namespace std;
+
 //generator<int>
 //range(int start, int end)
 //{
@@ -54,8 +67,8 @@ void coroutines_main()
 
     // Designated initializers:
     db aa{.c =10, .d = 20};
-    print(aa.c);
-    print(aa.d);
+    printc(aa.c);
+    printc(aa.d);
 
     // Template Syntax for lambdas:
     auto l = []<typename T>(T a) { return a * 10;};

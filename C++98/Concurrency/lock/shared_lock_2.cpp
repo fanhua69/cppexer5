@@ -4,12 +4,26 @@
 //
 //  Created by hua fan on 2024-01-01.
 //
-
 #include <stdio.h>
 #include <iostream>
 #include <shared_mutex>
 #include <thread>
 #include <mutex>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 std::mutex mutex_cout;
 
@@ -65,4 +79,8 @@ void shared_lock_main1()
     thread2.join();
     thread3.join();
 
+}
+
+void shared_lock_2_main()
+{
 }

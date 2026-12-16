@@ -4,9 +4,23 @@
 //
 //  Created by hua fan on 2023-09-03.
 //
-
 #include <stdio.h>
-#include "headers.h"
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <iostream>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 template <int N>
 int multipleN(int x)
@@ -22,8 +36,7 @@ public:
     double d;
 };
 
-
-void templateMain()
+void c__98_templates_templates_main()
 {
 
 
@@ -44,10 +57,6 @@ void templateMain()
 
 
 }
-
-#include "headers_2.h"
-#include <iostream>
-using namespace std;
 
 void templates_main()
 {

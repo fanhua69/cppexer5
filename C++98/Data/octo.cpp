@@ -4,12 +4,24 @@
 //
 //  Created by hua fan on 2023-11-01.
 //
-
 #include <stdio.h>
-#include "headers.h"
 #include <algorithm>
 #include <functional>
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
+using namespace std;
 
 int fff(int n)
 {
@@ -67,7 +79,7 @@ struct foo3
     }
 };
 
-void octoMain()
+void octo_main()
 {
     std::function<int(int)> f;
 

@@ -4,16 +4,27 @@
 //
 //  Created by hua fan on 2024-01-28.
 //
-
 #include <stdio.h>
 #include <chrono>
 #include <thread>
 #include <future>
-#include <chrono>
 #include <iostream>
-#include "headers.h"
 #include <functional>
 #include <cmath>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 int task()
 {

@@ -4,12 +4,25 @@
 //
 //  Created by hua fan on 2024-01-03.
 //
-
 #include <stdio.h>
 #include <semaphore>
 #include <list>
 #include <thread>
-#include "headers.h"
+#include <iostream>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+
+using namespace std;
 
 static std::counting_semaphore<1> g_semaphore(0);
 static std::list<int> g_data;
@@ -50,7 +63,6 @@ static void completeWork()
         }
     }
 }
-
 
 void counting_semaphore_main()
 {

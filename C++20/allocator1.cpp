@@ -4,12 +4,21 @@
 //
 //  Created by hua fan on 2025-10-21.
 //
-
 #include <iostream>
-#include "headers_2.h"
-#include <iostream>
-using namespace std;
-
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -34,7 +43,6 @@ public:
         ::operator delete (p);
     }
 };
-
 
 void allocator1_main()
 {

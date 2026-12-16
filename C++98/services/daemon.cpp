@@ -4,12 +4,12 @@
 //
 //  Created by hua fan on 2025-08-25.
 //
-
-#include "headers_2.h"
 #include <iostream>
-using namespace std;
-    
-
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
@@ -18,6 +18,16 @@ using namespace std;
 #include <fcntl.h>
 #include <time.h>
 #include <string.h>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
 
 void daemonize()
 {

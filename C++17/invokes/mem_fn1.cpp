@@ -4,11 +4,22 @@
 //
 //  Created by hua fan on 2025-11-11.
 //
-
-
-#include "headers_2.h"
 #include <iostream>
 #include <functional>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -22,6 +33,7 @@ public:
     int m_x;
 };
 }
+
 void mem_fn1_main()
 {
     auto f = std::mem_fn(&my_test::add);
@@ -36,6 +48,5 @@ void mem_fn1_main()
     {
         cout << f(vv, 33) << endl;
     }
-    
-    
+
 }

@@ -4,19 +4,32 @@
 //
 //  Created by hua fan on 2024-01-27.
 //
-
 #include <stdio.h>
-
-// Parking Lot
-
 #include <semaphore>
 #include <string>
 #include <vector>
-#include "headers.h"
 #include <thread>
 #include <random>
 #include <shared_mutex>
 #include <mutex>
+#include <iostream>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
+
+using namespace std;
+
+// Parking Lot
+
+
 
 std::deque<std::string> cars_in_parking_lot;
 int parking_lot_size = 5;

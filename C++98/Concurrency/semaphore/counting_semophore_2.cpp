@@ -4,7 +4,6 @@
 //
 //  Created by hua fan on 2024-12-14.
 //
-
 #include <semaphore>
 #include <thread>
 #include <iostream>
@@ -12,9 +11,19 @@
 #include "print.h"
 #include <vector>
 #include <queue>
+#include <map>
+#include <unordered_map>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include <list>
 
 using namespace std;
-
 
 std::counting_semaphore semw(1);
 
@@ -26,7 +35,6 @@ void worker2(int id)
     cout << "Working done: " << id << endl;
     semw.release();
 }
-
 
 void worker(int id) {
     semw.acquire(); // Wait if no resource is available.
@@ -74,7 +82,6 @@ vector<int> maxSlidingWindow(vector<int>& nums, int k)
     return r;
 
 }
-
 
 void counting_semaphore_2_main()
 {

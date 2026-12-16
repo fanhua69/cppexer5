@@ -4,18 +4,28 @@
 //
 //  Created by hua fan on 2023-08-25.
 //
-
 #include <stdio.h>
 #include <chrono>
 #include <memory>
 #include <thread>
 #include <iostream>
 #include <mutex>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <algorithm>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
-
+using namespace std;
 
 using namespace std::chrono;
-using namespace std;
 
 std::mutex g_dlMutex;
 std::mutex g_coutMutex;
@@ -171,7 +181,7 @@ void deleteThread()
     }
 }
 
-void timedQueueMain()
+void timedQueue_main()
 {
     thread t1(&addNodeThread);
     thread t2(&deleteThread);
@@ -183,10 +193,3 @@ void timedQueueMain()
 
 }
 
-#include "headers_2.h"
-#include <iostream>
-using namespace std;
-
-void timedQueue_main()
-{
-}

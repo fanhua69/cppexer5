@@ -4,11 +4,23 @@
 //
 //  Created by hua fan on 2024-11-14.
 //
-
 #include <thread>
 #include <iostream>
 #include <future>
 #include <chrono>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <deque>
+#include <stack>
+#include <string>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -26,12 +38,10 @@ class Rational
         int m_b;
 };
 
-
 Rational operator *(const Rational &a, const Rational &b)
 {
     return Rational(a.m_a * b.m_a , a.m_b * b.m_b);
 }
-
 
 class AAA
 {
@@ -55,7 +65,6 @@ public:
     }
 
 };
-
 
 void thread_management_main()
 {

@@ -4,10 +4,21 @@
 //
 //  Created by hua fan on 2024-11-10.
 //
-
 #include <string>
 #include <iostream>
 #include <vector>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <stdio.h>
+#include <algorithm>
+#include <chrono>
+#include <deque>
+#include <stack>
+#include <utility>
+#include <unordered_set>
+#include "print.h"
+#include <list>
 
 using namespace std;
 
@@ -32,10 +43,11 @@ public:
 
 };
 
-void ResourceManagerMain()
+void resourceManager_main()
 {
     vector<Person> persons;
     persons.push_back(Person("George"));
     persons.front().printName();
     cout <<  " bye " << endl;
 }
+
