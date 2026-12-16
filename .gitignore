@@ -1,0 +1,35 @@
+# 编译生成的文件
+*.o
+*.o.d
+*.a
+*.so
+*.dylib
+*.exe
+
+
+# Build directories
+build/
+cmake-build-*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Executables
+*.out
