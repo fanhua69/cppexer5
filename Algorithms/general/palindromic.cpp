@@ -162,6 +162,5 @@ void palindromic_main()
 {
     string s = "abcba";
     cout <<mancher(s) << endl;
-
 }
 
