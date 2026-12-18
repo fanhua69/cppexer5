@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-12-22.
 //
-#include <string>
-#include <iostream>
-#include <vector>
-#include "print.h"
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 bool isPalindromic(const string &s)
 {
@@ -90,7 +78,6 @@ int findMaxPalindromic(const string &s)
         }
     }
 
-
     int ml = 0;
 
     for(int i = 0; i < N; i++)
@@ -106,7 +93,6 @@ int findMaxPalindromic(const string &s)
     }
 
     return ml;
-
 
     return 0;
 }
@@ -157,6 +143,8 @@ string mancher(const string& os)
     return os.substr(start, len);
 
 }
+
+} // === compiling unit namespace end
 
 void palindromic_main()
 {

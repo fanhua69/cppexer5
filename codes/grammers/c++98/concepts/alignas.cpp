@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-02-11.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 struct Storage {
     char      a;
@@ -35,6 +23,8 @@ struct alignas(std::max_align_t) AlignasStorage {
     double    c;
     long long d;
 };
+
+} // === compiling unit namespace end
 
 void alignas_main()
 {

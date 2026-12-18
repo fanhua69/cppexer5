@@ -4,31 +4,20 @@
 //
 //  Created by hua fan on 2025-06-25.
 //
-#include <iostream>
-#include <functional>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void test_func()
 {
     cout << "in function" << endl;
     
 }
-    
+
+} // === compiling unit namespace end
+
 void refwrapper_main()
 {
     int a = 10;
@@ -63,7 +52,6 @@ void refwrapper_main()
     
     cout << a1 << ", " << b1 << " , " << c1 << endl;
     
-    
     int a2 = 1220;
     reference_wrapper<int> r12(a2);
     
@@ -76,7 +64,5 @@ void refwrapper_main()
     cout << typeid(r21).name() << endl;
     
     reference_wrapper<int> r22 = a2;
-    
-    
     
 }

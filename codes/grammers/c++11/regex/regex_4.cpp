@@ -4,28 +4,26 @@
 //
 //  Created by hua fan on 2024-02-04.
 //
-#include <stdio.h>
-#include <regex>
-#include <array>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace regex
+#include <latch> //
+#include <regex> //
+
+namespace // === compiling unit namespace start
 {
+
+void regex_test()
+{
+    std::array dd = {"Windows2000", "Windows98", "Windows...."};
+    std::regex re("Windows(?:98)");
+    for(auto s : dd)
+    {
+        cout << s << ", match : " << std::regex_match(s, re) << endl;
+    }
+}
+
+} // === compiling unit namespace end
 
 void regex_4_main()
 {
@@ -35,7 +33,6 @@ void regex_4_main()
 
     //for (auto s : ss)
       //  cout << s << ":" << std::regex_match(s, m) << endl;
-
 
     std::smatch m2;
     for(auto s: ss)
@@ -48,10 +45,7 @@ void regex_4_main()
         }
         cout << endl;
     }
-//}
 
-//void regex_5_main()
-//{
     std::string fnames[] = {"foo.txt", "bar.txt", "test", "a0.txt", "AAA.txt"};
     std::regex base_regex("([a-z]+)\\.txt");
     std::smatch base_match;
@@ -68,20 +62,5 @@ void regex_4_main()
             }
         }
     }
-   }
-
-    void regex_6_main()
-    {
-        std::array dd = {"Windows2000", "Windows98", "Windows...."};
-        std::regex re("Windows(?:98)");
-        for(auto s : dd)
-        {
-            cout << s << ", match : " << std::regex_match(s, re) << endl;
-        }
-    }
-
-
-
-
 }
 

@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2023-12-29.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <class T>
 void show_type(T& t)
@@ -44,6 +32,8 @@ string get_string()
 {
     return "hello world right ";
 }
+
+} // === compiling unit namespace end
 
 void perfect_forwarding_main()
 {

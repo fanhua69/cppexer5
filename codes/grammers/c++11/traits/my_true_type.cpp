@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2025-10-22.
 //
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 struct my_true_type
 {
@@ -79,7 +67,6 @@ using choose = typename std::conditional<B, T, F>::type;
 template <typename T>
 using Vec = std::vector<T>;
 
-
 template <bool B, typename T, typename F>
 struct myconditional
 {
@@ -98,6 +85,8 @@ void foo(T x)
     cout << "Integral :" << x << endl;
 }
 
+} // === compiling unit namespace end
+
 void my_true_type_main()
 {
     cout << is_char <int>::value << endl;
@@ -115,9 +104,5 @@ void my_true_type_main()
     
     choose<true, int , float> a;
     std::conditional<true, int, float>::type b;
-    
-    
-
-    
     
 }

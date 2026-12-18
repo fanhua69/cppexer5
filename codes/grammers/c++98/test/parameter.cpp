@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-01-07.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void paramteter_test_fun(int n, int m)
 {
@@ -37,6 +25,8 @@ int fun2()
     cout << "fun2 " << endl;
     return 2;
 }
+
+} // === compiling unit namespace end
 
 void parameter_main()
 {

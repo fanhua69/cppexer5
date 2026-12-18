@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2026-11-24.
 //
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename... Args>
 auto function_name(Args...args)
@@ -39,6 +27,8 @@ auto function_name2(First a, Rest... rest, Last last)
     cout << "size of rest:" << sizeof...(rest) << endl;
     cout << "Last:" << last << endl;
 }
+
+} // === compiling unit namespace end
 
 void function_parameter_pack_main()
 {

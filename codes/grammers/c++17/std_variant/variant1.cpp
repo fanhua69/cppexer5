@@ -4,24 +4,13 @@
 //
 //  Created by hua fan on 2025-06-25.
 //
-#include <iostream>
-#include <variant>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void variant1_main()
 {
@@ -50,7 +39,6 @@ void variant1_main()
     cout << v.index() << endl;
     cout << v2.index() << endl;
     
-    
     // visitor:
     auto visitor = [](auto && arg)
     {
@@ -69,7 +57,5 @@ void variant1_main()
     std::variant <int, std::string> v3;
     v3.emplace<std::string>(10,'x');
     cout << get<1> (v3) << endl;
-    
-    
     
 }

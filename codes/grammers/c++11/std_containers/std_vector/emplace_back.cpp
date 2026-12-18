@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-02-21.
 //
-#include <stdio.h>
-#include "print.h"
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class emplace_test
 {
@@ -46,6 +34,8 @@ public:
     int num;
 };
 
+} // === compiling unit namespace end
+
 void emplace_back_main()
 {
     printc("=====================");
@@ -64,7 +54,6 @@ void emplace_back_main()
     demo1.emplace(demo1.end(), 3);
     demo1.insert(demo1.begin()+1,  demo2.begin(), demo2.end());
     printc(demo1);
-
 
     cout << endl;
     demo1.erase(std::remove(demo1.begin(), demo1.end(), 3),demo1.end());

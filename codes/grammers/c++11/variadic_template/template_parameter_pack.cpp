@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2026-11-24.
 //
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <class... Ts>
 struct TypeList {
@@ -30,6 +18,8 @@ struct TypeList {
     template<class T>
     static constexpr bool contains = (std::is_same_v<Ts, T> || ...);
 };
+
+} // === compiling unit namespace end
 
 void template_parameter_pack_main()
 {

@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-02-01.
 //
-#include <stdio.h>
-#include <array>
-#include <algorithm>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 static void foo(int *p, int len)
 {
@@ -31,6 +18,8 @@ static void foo(int *p, int len)
     }
     cout << endl;
 }
+
+} // === compiling unit namespace end
 
 void array1_main()
 {
@@ -50,7 +39,5 @@ void array1_main()
 
     foo(&arr[0], arr.size());
     foo(arr.data(), arr.size());
-
-
 
 }

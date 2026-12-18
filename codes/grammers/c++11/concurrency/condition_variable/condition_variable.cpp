@@ -4,26 +4,11 @@
 //
 //  Created by hua fan on 2023-12-31.
 //
-#include <stdio.h>
-#include <condition_variable>
-#include <thread>
-#include <mutex>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 std::deque<int> q;
 std::mutex g_mutex;
@@ -69,6 +54,8 @@ void function2()
     }
 }
 
+} // === compiling unit namespace end
+
 void condition_variable_main()
 {
     std::thread t1(function1);
@@ -79,5 +66,4 @@ void condition_variable_main()
 
     return;
 }
-
 

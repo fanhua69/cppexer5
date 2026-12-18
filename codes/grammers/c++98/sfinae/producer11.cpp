@@ -4,29 +4,12 @@
 //
 //  Created by hua fan on 2025-10-24.
 //
-#include <iostream>
-#include <mutex>
-#include <condition_variable>
-#include <thread>
-#include <vector>
-#include "print.h"
-#include <list>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
+
 std::vector<int> data;
 atomic<bool> job_done = false;
 std::mutex mt;
@@ -61,7 +44,7 @@ void consumer()
     }
 }
 
-}
+} // === compiling unit namespace end
 
 void producer11_main()
 {

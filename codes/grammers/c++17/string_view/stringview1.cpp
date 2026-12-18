@@ -4,35 +4,18 @@
 //
 //  Created by hua fan on 2025-10-25.
 //
-#include <iostream>
-#include <mutex>
-#include <future>
-#include <functional>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace {
+namespace // === compiling unit namespace start
+{
+
 struct myv
 {
     explicit myv(int a, int b):x(a), y(b)
     {}
     
     explicit myv(int a) : x(a), y(a) {}
-    
     
     myv (const myv &a)
     {
@@ -99,7 +82,7 @@ myv operator + (const myv&a, const myv &b)
     return myv(a.x + b.x, a.y + b.y);
 }
 
-}
+} // === compiling unit namespace end
 
 void string_view_stringview1_main()
 {
@@ -126,6 +109,5 @@ void string_view_stringview1_main()
     std::future<int> fu = t.get_future();
     t(1,2);
     cout << fu.get() << endl;
-    
     
 }

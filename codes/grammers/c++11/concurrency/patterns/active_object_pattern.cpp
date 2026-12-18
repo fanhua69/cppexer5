@@ -4,29 +4,11 @@
 //
 //  Created by hua fan on 2024-12-30.
 //
-#include <queue>
-#include <iostream>
-#include <future>
-#include <thread>
-#include <functional>
-#include <mutex>
-#include <condition_variable>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class ActiveQueue
 {
@@ -51,7 +33,6 @@ public:
         return f;
     }
 
-
 private:
     std::deque<std::function<void()>> tasks_;
     std::mutex mutex_;
@@ -75,7 +56,6 @@ class ActiveObject
             worker_.join();
         }
 
-
         template <typename Func, typename ...Args>
         auto submit(Func&& func, Args&&...args)->std::future<decltype(func(args...))>
         {
@@ -86,7 +66,6 @@ class ActiveObject
 //                bind(std::forward<Func>(func), std::forward<Args>(args)...)
 //            );
 
-
             auto task = std::make_shared<std::packaged_task<ReturnType()>>
             (
                 [fu = std::forward<Func>(func), ...as = std::forward<Args>(args)]()
@@ -94,8 +73,6 @@ class ActiveObject
                     return fu(as...);
                 }
             );
-
-
 
             std::future<ReturnType> result = task->get_future();
             auto tf = std::function([task](){(*task)();});
@@ -127,7 +104,9 @@ int add(int a, int b)
     return a+b;
 }
 
-int active_object_pattern_main()
+} // === compiling unit namespace end
+
+void patterns_active_object_pattern_main()
 {
     ActiveObject activeObject;
     auto future1 = activeObject.submit(add, 2,1);
@@ -142,7 +121,5 @@ int active_object_pattern_main()
     cout << future3.get() << endl;
     cout << future4.get() << endl;
     cout << future5.get() << endl;
-
-    return 0;
 
 }

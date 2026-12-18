@@ -4,24 +4,6 @@
 //
 //  Created by hua fan on 2024-02-26.
 //
-#include <stdio.h>
-#include "print.h"
-#include <coroutine>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
-
-using namespace std;
 
 //generator<int>
 //range(int start, int end)
@@ -33,6 +15,10 @@ using namespace std;
 //    }
 //}
 
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class basea
 {
@@ -59,6 +45,8 @@ void fff(basea &a)
 {
     a.test(2);
 }
+
+} // === compiling unit namespace end
 
 void c__20_coroutines_coroutines_main()
 {
@@ -91,7 +79,6 @@ void c__20_coroutines_coroutines_main()
     int x = (int)(Color::red);
     Color y = static_cast<Color>(2);
     Color z = Color::red;
-
 
     for (vector<int> v{1,2,3}; auto a: v)
     {

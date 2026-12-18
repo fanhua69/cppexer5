@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-01-29.
 //
-#include <stdio.h>
-#include <iomanip>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename R, typename ...Args>
 R average(Args... args)
@@ -31,6 +18,8 @@ R average(Args... args)
     cout << typeid(N).name() <<endl;
     return (args + ...) / N;
 }
+
+} // === compiling unit namespace end
 
 void fold_expression_average_main()
 {

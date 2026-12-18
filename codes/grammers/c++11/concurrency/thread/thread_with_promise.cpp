@@ -4,27 +4,10 @@
 //
 //  Created by hua fan on 2025-11-07.
 //
-#include <iostream>
-#include <future>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <thread>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
 
 int func(float f)
@@ -32,7 +15,7 @@ int func(float f)
     return f* 10;
 }
 
-}
+} // === compiling unit namespace end
 
 void thread_with_promise_main()
 {

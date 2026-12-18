@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 5/12/25.
 //
-#include <vector>
-#include <ranges>
-#include <algorithm>
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 struct Student
 {
@@ -45,6 +32,8 @@ auto get_max_score(const std::vector<Student>& students, int year)
    auto it = std::ranges::max_element(v, std::less{}, &Student::score_);
    return it != v.end() ? it->score_ : 0;
 }
+
+} // === compiling unit namespace end
 
 void ranges_1_main()
 {

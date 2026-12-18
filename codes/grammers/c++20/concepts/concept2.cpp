@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2025-10-22.
 //
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template<typename T>
 concept rr = std::is_integral_v<T> || std::is_floating_point_v<T>;
@@ -51,6 +39,8 @@ void pprint(T a)
 {
     cout << a << endl;
 }
+
+} // === compiling unit namespace end
 
 void concept2_main()
 {

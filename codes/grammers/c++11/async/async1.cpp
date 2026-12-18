@@ -1,22 +1,7 @@
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <future>
-#include <chrono>
-#include <thread>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
+#include "headers.h"
 
-using namespace std;
+namespace // === compiling unit namespace start
+{
 
 std::mutex mu;
 
@@ -24,6 +9,8 @@ void worker(std::promise<int> promise)
 {
     promise.set_value(123);
 }
+
+} // === compiling unit namespace end
 
 void c__11_async_async1_main()
 {

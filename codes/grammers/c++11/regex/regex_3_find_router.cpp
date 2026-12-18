@@ -4,25 +4,8 @@
 //
 //  Created by hua fan on 2024-02-03.
 //
-#include <stdio.h>
-#include <regex>
-#include <functional>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
 namespace regex
 {
@@ -63,7 +46,6 @@ namespace regex
 
     };
 
-
     template <typename SERVER_TYPE>
     void start_server(SERVER_TYPE &server)
     {
@@ -103,10 +85,6 @@ namespace regex
         server.start();
 
     }
-
-
-
-
 
 }
 

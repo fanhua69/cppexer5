@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2023-11-01.
 //
-#include <stdio.h>
-#include <algorithm>
-#include <functional>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 int fff(int n)
 {
@@ -70,7 +57,6 @@ struct foo1
 
 auto func3 = [](int a) { return a * 2;};
 
-
 struct foo3
 {
     int foo(int a)
@@ -78,6 +64,8 @@ struct foo3
         return a*a;
     }
 };
+
+} // === compiling unit namespace end
 
 void octo_main()
 {

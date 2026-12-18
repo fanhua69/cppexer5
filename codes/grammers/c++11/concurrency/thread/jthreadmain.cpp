@@ -4,26 +4,11 @@
 //
 //  Created by hua fan on 2023-12-27.
 //
-#include <stdio.h>
-#include <array>
-#include <atomic>
-#include <iostream>
-#include <thread>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 std::atomic<long long> dataj{10};
 std::array<long long, 5> return_values{};
@@ -33,6 +18,8 @@ void do_work(int thread_num)
     long long val = dataj.fetch_add(1,std::memory_order_relaxed);
     return_values[thread_num] = val;
 }
+
+} // === compiling unit namespace end
 
 void jthreadmain_main()
 {

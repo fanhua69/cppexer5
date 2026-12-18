@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2025-07-23.
 //
-#include <iostream>
-#include <functional>
-#include "print.h"
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 struct AddOne
 {
@@ -52,7 +39,9 @@ int addfunction(int x)
 {
     return x + 2;
 }
-    
+
+} // === compiling unit namespace end
+
 void declvalue_functions_main()
 {
     // 1 . lambda
@@ -76,7 +65,6 @@ void declvalue_functions_main()
     printc(b());
     printc(b(231));
     
-    
     std::function<int()> f4 = b;
     printc(f4());
     
@@ -97,9 +85,6 @@ void declvalue_functions_main()
     printc(f71(foo, 1));
     printc(f71(3, 1));
  
-
-    
-
     // 6. Capture - less lambda as function pointer:
     auto l = [](int x){return x + 1;};
     int(*fp)(int) = l;
@@ -107,8 +92,5 @@ void declvalue_functions_main()
     printc((*fp)(122));
     std::function<int(int)> f8 = fp;
     printc(f8(122));
-    
-    
-    
     
 }

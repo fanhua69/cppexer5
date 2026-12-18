@@ -4,27 +4,10 @@
 //
 //  Created by hua fan on 2025-09-23.
 //
-#include <iostream>
-#include <algorithm>
-#include <functional>
-#include <ostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
 
 class test
@@ -42,7 +25,6 @@ public:
     friend inline void ttt(test& a)
     {}
     
-
 protected:
     
     int m_data;
@@ -65,8 +47,7 @@ void foo()
     
 }
 
-
-}
+} // === compiling unit namespace end
 
 void inlinevariable_main()
 {

@@ -4,27 +4,13 @@
 //
 //  Created by hua fan on 2024-01-28.
 //
-#include <stdio.h>
-#include <iomanip>
-#include <locale>
-#include <sstream>
-#include <time.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void money_main()
 {
@@ -54,12 +40,9 @@ void money_main()
 
     cout << val << endl;
 
-
-
     cout << time(0) << endl;
 
     int n = rand() % 100;
     cout << n << endl;
-
 
 }

@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2023-09-23.
 //
-#include <stdio.h>
-#include "print.h"
-#include <algorithm>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class Solution {
 public:
@@ -63,6 +51,8 @@ private:
         route_.push_back(src);
     }
 };
+
+} // === compiling unit namespace end
 
 void fintItinerary_main()
 {

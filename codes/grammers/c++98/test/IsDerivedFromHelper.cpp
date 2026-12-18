@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-10-25.
 //
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <class B, class A>
 class IsDerivedFromHelper
@@ -72,6 +60,8 @@ int ttttt(...)
     return 1000;
 }
 
+} // === compiling unit namespace end
+
 namespace details
 {
     template<typename B>
@@ -85,7 +75,10 @@ namespace details
     template<typename, typename>
     auto test_is_base_of(...) -> std::true_type; // private or ambiguous base
 }
- 
+
+namespace // === compiling unit namespace start
+{
+
 template<typename Base, typename Derived>
 struct is_base_of :
     std::integral_constant<
@@ -95,8 +88,7 @@ struct is_base_of :
         decltype(details::test_is_base_of<Base, Derived>(0))::value
     > {};
 
-
-
+} // === compiling unit namespace end
 
 void IsDerivedFromHelper_main()
 {

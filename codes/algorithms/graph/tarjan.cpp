@@ -4,28 +4,11 @@
 //
 //  Created by hua fan on 2025-11-27.
 //
-#include <iostream>
-#include <functional>
-#include <queue>
-#include <stack>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace {
-
+namespace // === compiling unit namespace start
+{
 
 vector<vector<int>> tarjan(vector<vector<int>> & g)
 {
@@ -135,7 +118,6 @@ vector<vector<int>> tarjan_scc(const vector<vector<int>>& g)
     return sccs;
 }
 
-
 vector<vector<int>> tarjan3(vector<vector<int>> &g)
 {
     vector<vector<int>> sscs;
@@ -190,7 +172,7 @@ vector<vector<int>> tarjan3(vector<vector<int>> &g)
     return sscs;
 }
 
-}
+} // === compiling unit namespace end
 
 void tarjan_main()
 {
@@ -254,7 +236,6 @@ void tarjan_main()
         {3},    // 2 → 3
         {1}     // 3 → 1  (形成环 1-2-3-1)
     };
-    
     
     tarjan(counterexample);
 

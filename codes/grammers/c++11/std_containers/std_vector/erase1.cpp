@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-11-22.
 //
-#include <vector>
-#include <iostream>
-#include <list>
-#include <set>
-#include <map>
-#include <utility>
-#include <unordered_set>
-#include <unordered_map>
-#include <iterator>
-#include "print.h"
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename ...Ts>
 double sum(Ts ... args)
@@ -40,6 +27,8 @@ void sss(const std::unordered_map<int,int> &m)
 {
     cout << m.at(1) << endl;
 }
+
+} // === compiling unit namespace end
 
 void erase1_main()
 {
@@ -64,7 +53,6 @@ void erase1_main()
     m.erase(1);
     printc(m);
 
-
     unordered_set<int> ss;
     printc(ss.count(1));
     printc("sadfsd", 1, 2, 's',222.222);
@@ -83,7 +71,6 @@ void erase1_main()
 //    copy(istream_iterator<string>(cin), istream_iterator<string>(), std::back_inserter(sss));
 //    copy(sss.begin(), sss.end(), ostream_iterator<string>(cout, ","));
 
-
     //copy(istream_iterator<string>(cin), istream_iterator<string>(), ostream_iterator<string>(cout," "));
 
     vector<string>::reverse_iterator itr = sss.rbegin();
@@ -92,7 +79,5 @@ void erase1_main()
 
     vector<string>::iterator it3 = std::min_element(sss.begin(), sss.end());
     printc(*it3);
-
-
 
 }

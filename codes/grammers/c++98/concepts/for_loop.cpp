@@ -4,29 +4,19 @@
 //
 //  Created by hua fan on 2024-02-18.
 //
-#include <stdio.h>
-#include "print.h"
-#include <list>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 string getString()
 {
     cout << "Get String : " << endl;
     return "abcde";
 }
+
+} // === compiling unit namespace end
 
 void concepts_for_loop_main()
 {

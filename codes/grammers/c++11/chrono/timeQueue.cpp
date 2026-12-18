@@ -4,28 +4,13 @@
 //
 //  Created by hua fan on 2024-05-04.
 //
-#include <stdio.h>
-#include <chrono>
-#include <list>
-#include <iostream>
-#include <thread>
-#include <mutex>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
 
-using namespace std;
+#include "headers.h"
 
 using namespace std::chrono;
 
+namespace // === compiling unit namespace start
+{
 
 struct Data
 {
@@ -40,7 +25,6 @@ struct Data
 };
 
 std::mutex g_mutexData;
-
 
 std::list <Data> g_list;
 int g_duration;
@@ -113,6 +97,8 @@ void DeleteDataThread()
         deleteData();
     }
 }
+
+} // === compiling unit namespace end
 
 void timeQueue_main()
 {

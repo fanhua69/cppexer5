@@ -4,26 +4,10 @@
 //
 //  Created by hua fan on 2025-10-24.
 //
-#include <type_traits>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
 
 template <typename T>
@@ -53,7 +37,6 @@ struct Foo {
     }
 };
 
-
 template <bool B, typename T = void>
 using enable_if_tt = typename enable_if<B, T>::type;
 
@@ -71,7 +54,7 @@ struct C
     int v;
 };
 
-}
+} // === compiling unit namespace end
 
 void sfinae3_main()
 {

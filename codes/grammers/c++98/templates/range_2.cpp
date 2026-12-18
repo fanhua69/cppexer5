@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-01-18.
 //
-#include <stdio.h>
-#include <iostream>
-#include <ranges>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template<typename T>
 struct range_t : private T
@@ -38,7 +25,9 @@ struct scalar_t
 };
 
 static_assert(not std::ranges::range<scalar_t<int>>);
- 
+
+} // === compiling unit namespace end
+
 void range_2_main()
 {
     range_t<std::vector<int>> r;

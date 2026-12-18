@@ -4,26 +4,14 @@
 //
 //  Created by hua fan on 2024-11-12.
 //
-#include <random>
-#include <iostream>
-#include <string>
-#include <sstream>
-#include <map>
-#include <any>
-#include <vector>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+#include <any> //
+#include <random> //
+
+namespace // === compiling unit namespace start
+{
 
 void setAge(const int &a)
 {
@@ -34,6 +22,8 @@ void setAge(int &a)
 {
     int aa = a;
 }
+
+} // === compiling unit namespace end
 
 void random_main()
 {
@@ -51,9 +41,6 @@ void random_main()
 
     std::any a1 = 1012321;
     cout << std::any_cast<int>(a1) << endl;
-
-
-
 
 }
 

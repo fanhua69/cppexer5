@@ -4,25 +4,11 @@
 //
 //  Created by hua fan on 2024-12-12.
 //
-#include <iostream>
-#include <map>
-#include <mutex>
-#include <thread>
-#include <chrono>
-#include <vector>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 static map<chrono::time_point<chrono::steady_clock>, string> time_data;
 
@@ -99,6 +85,8 @@ void deleteDurationData()
         std::this_thread::sleep_for(500ms);
     }
 }
+
+} // === compiling unit namespace end
 
 void stay_for_time_main()
 {

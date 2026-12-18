@@ -4,27 +4,14 @@
 //
 //  Created by hua fan on 2024-11-13.
 //
-#include <iostream>
-#include <vector>
-#include <queue>
-#include <utility>
-#include <limits>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 // Define a structure for the graph as an adjacency list
+
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
 typedef pair<int, int> Edge; // (weight, destination)
 typedef vector<vector<Edge>> Graph;
 
@@ -57,7 +44,9 @@ vector<int> dijkstra(const Graph &graph, int source) {
     return distance;
 }
 
-int dijkstra_2_main() {
+} // === compiling unit namespace end
+
+void dijkstra_2_main() {
     int nodes = 5;
     Graph graph(nodes);
 
@@ -78,5 +67,4 @@ int dijkstra_2_main() {
         cout << "To node " << i << " -> " << shortestPaths[i] << endl;
     }
 
-    return 0;
 }

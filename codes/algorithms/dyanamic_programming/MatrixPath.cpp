@@ -4,39 +4,24 @@
 //
 //  Created by hua fan on 2023-09-30.
 //
-#include <stdio.h>
-#include <string>
-#include <utility>
-#include <algorithm>
-#include <iostream>
-#include <vector>
-#include <deque>
-#include <stack>
-#include <list>
-#include <map>
-#include <set>
-#include <unordered_map>
-#include <unordered_set>
-#include <chrono>
-#include "print.h"
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 int findPath(vector<vector<int>> &matrix)
 {
     int R = matrix.size();
     int C = matrix[0].size();
 
-
     for(int i = 1; i < C; i++)
         if( matrix[0][i-1] == 0)
             matrix[0][i] = 0;
 
-
     for(int i = 1; i < R; i++)
         if(matrix[i-1][0] == 0)
             matrix[i][0] = 0;
-
 
     for(int i = 1; i < R; i++)
     {
@@ -48,7 +33,6 @@ int findPath(vector<vector<int>> &matrix)
             }
         }
     }
-
 
     return matrix[R-1][C-1];
 }
@@ -77,6 +61,8 @@ int findPath2(vector<vector<int>> &matrix)
 
     return matrix[0][0];
 }
+
+} // === compiling unit namespace end
 
 void MatrixPath_main()
 {

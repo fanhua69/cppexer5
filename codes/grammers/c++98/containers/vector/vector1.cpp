@@ -4,23 +4,13 @@
 //
 //  Created by hua fan on 2024-02-01.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void vector1_main()
 {
@@ -31,7 +21,6 @@ void vector1_main()
     v.push_back(1);
     cout << "size:" << v.size() << endl;
     cout << "capacity:" << v.capacity() << endl;
-
 
     v.push_back(2);
     v.push_back(3);
@@ -52,11 +41,9 @@ void vector1_main()
     cout << "size:" << v.size() << endl;
     cout << "capacity:" << v.capacity() << endl;
 
-
     v.resize(129);
     cout << "after resize 129 , size:" << v.size() << endl;
     cout << "capacity:" << v.capacity() << endl;
-
 
     v.clear();
     cout << "size:" << v.size() << endl;
@@ -65,8 +52,5 @@ void vector1_main()
     v.shrink_to_fit();
     cout << "size:" << v.size() << endl;
     cout << "capacity:" << v.capacity() << endl;
-
-
-
 
 }

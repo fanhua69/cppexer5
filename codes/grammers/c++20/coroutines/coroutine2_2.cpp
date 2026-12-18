@@ -4,26 +4,11 @@
 //
 //  Created by hua fan on 2025-01-03.
 //
-#include <coroutine>
-#include <iostream>
-#include <optional>
-#include <exception>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename T>
 struct Generator
@@ -81,12 +66,13 @@ Generator<int> range(int start, int end)
     }
 }
 
-int coroutine2_2_main()
+} // === compiling unit namespace end
+
+void coroutine2_2_main()
 {
     auto gen = range(1, 5);
     for (int i = gen.next(); i != 0; i = gen.next())
     {
         std::cout << i << "\n"; // Output: 1 2 3 4
     }
-    return 0;
 }

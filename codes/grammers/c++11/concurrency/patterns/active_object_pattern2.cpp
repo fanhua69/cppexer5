@@ -4,28 +4,11 @@
 //
 //  Created by hua fan on 2024-12-31.
 //
-#include <queue>
-#include <thread>
-#include <mutex>
-#include <chrono>
-#include <functional>
-#include <iostream>
-#include <future>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class ActiveObjectQueue2
 {
@@ -50,7 +33,6 @@ public:
         queue_.pop_front();
         return f;
     }
-
 
 private:
 
@@ -91,7 +73,6 @@ public:
 //        this->queue_.enqueue([t](){(*t)();});
         this->queue_.enqueue(ff);
 
-
         return f;
     }
 
@@ -131,7 +112,6 @@ void ActiveObjectMain2()
     cout << f1.get() << endl;
     cout << f2.get() << endl;
 
-
     char *p=new char [10];
     int *pi = new(p) int [2];
     pi[0] = 11;
@@ -147,6 +127,8 @@ void ActiveObjectMain2()
     vector<int> v2 = std::move(v1);
     cout << v1.size() << endl;
 }
+
+} // === compiling unit namespace end
 
 void active_object_pattern2_main()
 {

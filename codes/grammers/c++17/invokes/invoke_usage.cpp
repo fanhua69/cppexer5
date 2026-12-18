@@ -1,25 +1,14 @@
-#include <stdio.h>
-#include <string>
-#include <utility>
-#include <algorithm>
-#include <iostream>
-#include <vector>
-#include <deque>
-#include <stack>
-#include <list>
-#include <map>
-#include <set>
-#include <unordered_map>
-#include <unordered_set>
-#include <chrono>
-#include "print.h"
+#include "headers.h"
 
-using namespace std;
+namespace // === compiling unit namespace start
+{
 
 static int test(int a, int b)
 {
     return a + b;
 }
+
+} // === compiling unit namespace end
 
 void invoke_usage_main()
 {
@@ -58,7 +47,5 @@ void invoke_usage_main()
     test2 t2;
     cout << std::invoke(&test2::test, t2, 1234) << endl;
     cout << std::invoke(&test2::test, &t2, 1234) << endl;
-
-
 
 }

@@ -4,26 +4,12 @@
 //
 //  Created by hua fan on 2025-09-21.
 //
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
+
 struct node
 {
     int val;
@@ -37,7 +23,6 @@ struct node
         cout << "Destructing : " << val << endl;
     }
 };
-
 
 void des_list(node *head)
 {
@@ -57,7 +42,7 @@ void des_list2(node *head)
     }
 }
 
-}
+} // === compiling unit namespace end
 
 void list1_main()
 {
@@ -81,8 +66,5 @@ void list1_main()
     }
     
     des_list2(head);
-    
-    
-    
     
 }

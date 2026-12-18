@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-01-31.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 using foo = void(int);
 
@@ -43,6 +31,8 @@ void f2(int n)
 {
     cout << n * 2 << endl;
 }
+
+} // === compiling unit namespace end
 
 void closure_main()
 {

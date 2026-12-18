@@ -4,25 +4,15 @@
 //
 //  Created by hua fan on 2025-01-03.
 //
-#include <concepts>
-#include <iostream>
-#include <vector>
-#include "concepts.h"
-#include <list>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
 
-using namespace std;
+#include "headers.h"
+
+#include "concepts.h" //
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void concepts_1_main()
 {

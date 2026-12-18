@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-02-01.
 //
-#include <stdio.h>
-#include <tuple>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 auto get_student(int id)
 {
@@ -36,6 +23,8 @@ auto get_student(int id)
 
     return std::make_tuple(0.0, 'D', "NULL");
 }
+
+} // === compiling unit namespace end
 
 void tuple1_main()
 {
@@ -78,7 +67,6 @@ void tuple1_main()
     cout << std::get<3>(t3) << endl;
     cout << std::get<4>(t3) << endl;
 //    cout << std::get<5>(t3) << endl;
-
 
     //
 

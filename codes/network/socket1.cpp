@@ -4,23 +4,6 @@
 //
 //  Created by hua fan on 2025-07-26.
 //
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 //#include <cstring>       // memset
 //#include <sys/socket.h>  // socket, connect
@@ -28,11 +11,17 @@ using namespace std;
 //#include <arpa/inet.h>   // inet_pton
 //#include <unistd.h>      // close
 
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void smain2()
 {
     //int sockfd = socket(AF_INET, SOCK_STREAM, 0);
 }
+
+} // === compiling unit namespace end
 
 void socket1_main()
 {

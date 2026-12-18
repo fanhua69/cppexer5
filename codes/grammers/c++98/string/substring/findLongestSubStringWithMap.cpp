@@ -4,27 +4,16 @@
 //
 //  Created by hua fan on 2023-08-10.
 //
-#include <stdio.h>
-#include <string>
-#include <unordered_map>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 //////////////////////////////////////////////////////////////////
 // Find the longest substring without any duplicated characters:
 //////////////////////////////////////////////////////////////////
+
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
 string findLongestSubstring2(const string &s)
 {
     string result;
@@ -90,8 +79,6 @@ string findLongestSubstring(const string &s)
     if(ms.length() > re.length())
         re = ms;
 
-
-
     return re;
 }
 
@@ -139,6 +126,8 @@ void test5()
 {
     printResult("abcdebafg", "cdebafg");
 }
+
+} // === compiling unit namespace end
 
 void findLongestSubStringWithMap_main()
 {

@@ -4,29 +4,18 @@
 //
 //  Created by hua fan on 2024-02-01.
 //
-#include <stdio.h>
-#include <variant>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 // https://blog.csdn.net/qq_21438461/article/details/132659408
 //4. std::visit 简介
 //std::visit 是 C++17 中引入的一个工具，
 // 用于访问和操作存储在 std::variant 类型中的数据。std::variant 是一种类型安全的联合体，可以存储固定集合中的任何类型，但在任何给定时间只能持有这些类型中的一个。
+
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void variant_visit_main()
 {
@@ -49,7 +38,6 @@ void variant_visit_main()
             cout << "visiting string " << x << endl;
     }, v);
 
-
     // std::get_if
     if (auto p = std::get_if<float>(&v))
     {
@@ -63,13 +51,11 @@ void variant_visit_main()
         cout << " float value : " << value << endl;
     }
 
-
     else if (std::holds_alternative<int>(v))
     {
         auto value = std::get<int>(v);
         cout << " int value : " << value << endl;
     }
-
 
     v = "sdfdsafa";
     if (std::holds_alternative<string>(v))

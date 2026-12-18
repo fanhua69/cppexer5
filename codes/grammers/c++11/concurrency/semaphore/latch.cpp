@@ -4,30 +4,14 @@
 //
 //  Created by hua fan on 2024-01-04.
 //
-#include <stdio.h>
-#include <latch>
-#include <mutex>
-#include <thread>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 std::latch workDone(4);
 std::latch goHome(1);
-
 
 void synchronizeOut(const std::string s)
 {
@@ -55,6 +39,8 @@ class Worker
 
 class NNN
 {};
+
+} // === compiling unit namespace end
 
 void latch_main()
 {

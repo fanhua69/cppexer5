@@ -4,24 +4,13 @@
 //
 //  Created by hua fan on 2025-09-19.
 //
-#include <iostream>
-#include <deque>
-#include <algorithm>
-#include <queue>
-#include "print.h"
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <chrono>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void deque3_main()
 {
@@ -32,7 +21,6 @@ void deque3_main()
     q.push_back(2);
     q.emplace_front(3);
     q.emplace_back(4);
-    
     
     std::sort(q.begin(), q.end());
     
@@ -47,5 +35,4 @@ void deque3_main()
     
     std::copy_backward(q.begin(), q.begin() + 3, q.end());
 
-    
 }

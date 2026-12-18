@@ -4,30 +4,14 @@
 //
 //  Created by hua fan on 2025-08-25.
 //
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <stdio.h>
-#include <stdlib.h>
-#include <unistd.h>
-#include <sys/types.h>
-#include <sys/stat.h>
-#include <fcntl.h>
-#include <time.h>
-#include <string.h>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+#include <unistd.h>  // fork setsid chdir close STDIN_FILENO sleep
+#include <sys/stat.h>  // umask
+
+namespace // === compiling unit namespace start
+{
 
 void daemonize()
 {
@@ -51,6 +35,8 @@ void daemonize()
     close(STDOUT_FILENO);
     close(STDERR_FILENO);
 }
+
+} // === compiling unit namespace end
 
 void daemon_main()
 {

@@ -4,27 +4,11 @@
 //
 //  Created by hua fan on 2025-01-18.
 //
-#include <utility>
-#include <atomic>
-#include <iostream>
-#include <thread>
-#include <mutex>
-#include <memory>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 std::mutex               mt_wait;
 std::mutex               mt_atomic;
@@ -69,6 +53,8 @@ std::unique_ptr<int> setdata()
     std::unique_ptr<int> p = make_unique<int>(22);
     return p;
 }
+
+} // === compiling unit namespace end
 
 void atomic_1_main()
 {

@@ -4,26 +4,11 @@
 //
 //  Created by hua fan on 2024-01-04.
 //
-#include <stdio.h>
-#include <iostream>
-#include <barrier>
-#include <mutex>
-#include <string>
-#include <thread>
-#include <chrono>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 static std::barrier workDone(4);
 static std::mutex coutMutex;
@@ -60,7 +45,6 @@ class FullTimeWorker
             syncOut(name + ": " + " Night work done!\n");
         }
         
-
         void operator () ()
         {
             doMorningWork();
@@ -78,6 +62,8 @@ class FullTimeWorker
         std::string name;
         int worktime;
 };
+
+} // === compiling unit namespace end
 
 void barrier_main()
 {
@@ -98,13 +84,5 @@ void barrier_main()
     t3.join();
     t4.join();
 
-
-
 }
-
-
-
-
-
-
 

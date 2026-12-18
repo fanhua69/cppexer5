@@ -4,25 +4,11 @@
 //
 //  Created by hua fan on 2025-06-25.
 //
-#include <iostream>
-#include <optional>
-#include <functional>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 struct person
 {
@@ -36,7 +22,9 @@ std::optional<int> find(int n)
         return n;
     return std::nullopt;
 }
-    
+
+} // === compiling unit namespace end
+
 void optional_main()
 {
     std::optional<int> o;
@@ -79,7 +67,6 @@ void optional_main()
         cout << "not found" << endl;
     }
     
-    
     person p;
     p.name = "david";
     p.nickname = "nickname";
@@ -98,7 +85,6 @@ void optional_main()
     {
         cout << "no value " << endl;
     }
-    
     
     optional <string> b = "assss";
     optional <string> b3 = std::move(b);
@@ -120,7 +106,6 @@ void optional_main()
         optRef->get() = "World";
         cout << "Original string after changing reference:" << s << endl;
     }
-    
     
     //
     int c1 = 20;

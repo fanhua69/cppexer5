@@ -4,28 +4,10 @@
 //
 //  Created by hua fan on 2025-09-16.
 //
-#include <iostream>
-#include <mutex>
-#include <future>
-#include <thread>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
 
 thread_local int thread_local_counter;
@@ -45,8 +27,7 @@ int worker(int id)
     return thread_local_counter;
 }
 
-
-}
+} // === compiling unit namespace end
 
 void async_collect_main()
 {
@@ -56,7 +37,6 @@ void async_collect_main()
         gc.push_back(std::async(std::launch::async, worker, i));
     }
 
-    
     int sum = 0;
     for(auto &f : gc)
         sum+=f.get();

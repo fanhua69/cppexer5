@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-11-30.
 //
-#include <vector>
-#include <iostream>
-#include "print.h"
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class heap
 {
@@ -94,6 +82,8 @@ class heap
     public:
         vector<int> m_data;
 };
+
+} // === compiling unit namespace end
 
 void heap1_main()
 {

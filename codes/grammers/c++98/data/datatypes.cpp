@@ -4,23 +4,13 @@
 //
 //  Created by hua fan on 2023-11-08.
 //
-#include <stdio.h>
-#include <algorithm>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void datatypes_main()
 {  
@@ -53,7 +43,6 @@ void datatypes_main()
 
     if (std::any_of(v.begin(), v.end(), DivisibleBy(5)))
         std::cout << "At least one is divisible by 7\n";
-
 
     std::tuple<int,int,int> p = {1,2,3};
     cout << get<2>(p) << endl;

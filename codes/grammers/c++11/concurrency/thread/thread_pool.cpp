@@ -4,31 +4,10 @@
 //
 //  Created by hua fan on 2024-02-05.
 //
-#include <stdio.h>
-#include <future>
-#include <thread>
-#include <functional>
-#include <queue>
-#include <iostream>
-#include <random>
-#include "thread_pool.hpp"
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 //  https://zhuanlan.zhihu.com/p/367309864
+
+#include "headers.h"
 
 namespace concurency
 {
@@ -40,7 +19,6 @@ namespace concurency
     auto rnd = std::bind(dist, mt);
 
     void simulate_hard_computation();
-
 
 }
 

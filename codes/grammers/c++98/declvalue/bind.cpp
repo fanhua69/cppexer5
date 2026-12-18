@@ -4,26 +4,13 @@
 //
 //  Created by hua fan on 2024-11-23.
 //
-#include <vector>
-#include <iostream>
-#include <set>
-#include <functional>
-#include "print.h"
-#include <utility>
-#include <algorithm>
-#include <random>
-#include <map>
-#include <numeric>
-#include <unordered_map>
-#include <stdio.h>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void bind_main()
 {
@@ -51,8 +38,6 @@ void bind_main()
 
     s1.replace(1, 2 , 3, 'c');
     printc(s1);
-
-
 
 }
 

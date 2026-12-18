@@ -1,28 +1,16 @@
 // server.cpp
-#include <iostream>
-#include <vector>
-#include <unistd.h>
-#include <cstring>
-#include <netinet/in.h>
-#include <sys/socket.h>
-#include <sys/types.h>
-#include <sys/event.h>
-#include <fcntl.h>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+#include <unistd.h>  // close read write
+#include <fcntl.h>  // fcntl F_GETFL F_SETFL O_NONBLOCK
+#include <sys/socket.h>  // socket bind listen setsockopt AF_INET SOCK_STREAM
+#include <netinet/in.h>  // sockaddr_in INADDR_ANY
+#include <arpa/inet.h>  // htons
+#include <sys/event.h>  // kqueue kevent EVFILT_READ EV_ADD
+
+namespace // === compiling unit namespace start
+{
 
 constexpr int PORT = 8888;
 constexpr int MAX_EVENTS = 64;
@@ -32,14 +20,16 @@ int make_socket_non_blocking(int sfd) {
     return fcntl(sfd, F_SETFL, flags | O_NONBLOCK);
 }
 
-int socket_server_main()
+} // === compiling unit namespace end
+
+void socket_server_main()
 {
     int listen_fd = socket(AF_INET, SOCK_STREAM, 0);
     
     if (listen_fd < 0)
     {
         perror("socket");
-        return 1;
+        return;
     }
 
     int opt = 1;
@@ -50,14 +40,14 @@ int socket_server_main()
     server_addr.sin_addr.s_addr = INADDR_ANY;
     server_addr.sin_port = htons(PORT);
 
-    if (bind(listen_fd, (sockaddr*)&server_addr, sizeof(server_addr)) < 0) {
+    if (::bind(listen_fd, (sockaddr*)&server_addr, sizeof(server_addr)) < 0) {
         perror("bind");
-        return 1;
+        return;
     }
 
     if (listen(listen_fd, SOMAXCONN) < 0) {
         perror("listen");
-        return 1;
+        return;
     }
 
     make_socket_non_blocking(listen_fd);
@@ -66,7 +56,7 @@ int socket_server_main()
     if (kq == -1)
     {
         perror("kqueue");
-        return 1;
+        return;
     }
 
     struct kevent change;
@@ -75,7 +65,7 @@ int socket_server_main()
     if (kevent(kq, &change, 1, NULL, 0, NULL) == -1)
     {
         perror("kevent register listen_fd");
-        return 1;
+        return;
     }
 
     std::cout << "Server listening on port " << PORT << std::endl;
@@ -122,6 +112,5 @@ int socket_server_main()
     }
 
     close(listen_fd);
-    return 0;
 }
 

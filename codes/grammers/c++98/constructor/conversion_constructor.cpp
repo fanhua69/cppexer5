@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2023-12-31.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class ccc
 {
@@ -45,6 +33,8 @@ void func(ccc c)
     cout << c.m_r << endl;
 }
 
+} // === compiling unit namespace end
+
 void conversion_constructor_main()
 {
     ccc c (1.1);
@@ -55,6 +45,5 @@ void conversion_constructor_main()
     cout << c + 213 << endl;
 
     func(1234);
-
 
 }

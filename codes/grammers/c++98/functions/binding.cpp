@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2023-12-31.
 //
-#include <stdio.h>
-#include <functional>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 static double func(int a, float b, double c, string d)
 {
@@ -38,6 +25,8 @@ static void func2(int &a, int &b)
      std::cout << "b: " << &b << ", " << b << std::endl;
 
 }
+
+} // === compiling unit namespace end
 
 void binding_main()
 {

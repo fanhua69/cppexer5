@@ -4,25 +4,11 @@
 //
 //  Created by hua fan on 2025-11-11.
 //
-#include <iostream>
-#include <span>
-#include <numeric>
-#include <vector>
-#include "print.h"
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void modify(std::span<int> &s)
 {
@@ -37,6 +23,8 @@ decltype(auto) aaaaddd(int x)
     int y = x;
     return (x);
 }
+
+} // === compiling unit namespace end
 
 void span1_main()
 {
@@ -53,7 +41,6 @@ void span1_main()
     
     auto d = aaaaddd(10);
     cout << typeid(d).name() << endl;
-    
     
     int a = 0b1010'1011;
     cout <<  a << endl;

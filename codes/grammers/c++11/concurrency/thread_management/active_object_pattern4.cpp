@@ -4,27 +4,11 @@
 //
 //  Created by hua fan on 2025-05-30.
 //
-#include <queue>
-#include <functional>
-#include <utility>
-#include <thread>
-#include <iostream>
-#include <future>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class ActiveQueue4
 {
@@ -90,11 +74,12 @@ public:
     }
 };
 
+} // === compiling unit namespace end
+
 void active_object_pattern4_main()
 {
     ActiveObject4 ao;
     ao.addTask([](int i, int j){cout <<"working..." << endl; return i+j;}, 1,2);
-    
     
     int a[5]={1,2,3,4,5};
     int *ptr=(int *)(&a+1);
@@ -104,5 +89,4 @@ void active_object_pattern4_main()
     printf("%d,%d",*(a+1),*(ptr-1));
 
 }
-
 

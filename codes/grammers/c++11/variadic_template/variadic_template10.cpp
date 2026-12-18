@@ -1,22 +1,6 @@
-#include <stdio.h>
-#include <string>
-#include <utility>
-#include <algorithm>
-#include <iostream>
-#include <vector>
-#include <deque>
-#include <stack>
-#include <list>
-#include <map>
-#include <set>
-#include <unordered_map>
-#include <unordered_set>
-#include <chrono>
-#include "print.h"
+#include "headers.h"
 
-using namespace std;
-
-namespace
+namespace // === compiling unit namespace start
 {
 
 struct Sum
@@ -72,7 +56,7 @@ void addable(T a, T b)
     cout << "not addable    " << endl;
 }
 
-}
+} // === compiling unit namespace end
 
 void variadic_template10_main()
 {

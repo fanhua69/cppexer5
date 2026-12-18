@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2025-01-06.
 //
-#include <utility>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename T>
 void fun1(const T& t){
@@ -33,10 +21,10 @@ void fun1(const T& t, Args ... args){
     fun1(args...);//递归解决，利用模板推导机制，每次取出第一个，缩短参数包的大小。
 }
 
+} // === compiling unit namespace end
+
 void integer_sequence_main()
 {
     fun1(1,2,3);
 }
-
-
 

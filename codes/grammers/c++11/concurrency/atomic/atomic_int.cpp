@@ -4,26 +4,11 @@
 //
 //  Created by hua fan on 2024-12-13.
 //
-#include <atomic>
-#include <thread>
-#include <mutex>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 std::atomic_int ga_total = 0;
 int g_i = 0;
@@ -45,6 +30,8 @@ void thread2()
         ++g_i;
     }
 }
+
+} // === compiling unit namespace end
 
 void atomic_atomic_int_main()
 {

@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2025-10-09.
 //
-#include <iostream>
-#include <algorithm>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 string trim(string& s)
 {
@@ -114,11 +102,12 @@ struct is_vector<std::vector<T, A>> : std::true_type
 {
 };
 
+} // === compiling unit namespace end
+
 void coroutine3_main()
 {
     vector<int> v;
     cout << is_vector<vector<int>>::value << endl;
     cout << is_vector<decltype(v)>::value <<endl;
  
-    
 }

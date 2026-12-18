@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-02-17.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename T, typename U>
 decltype((*(T*)0)+(*(U*)0)) add(T t, U u)
@@ -42,6 +30,8 @@ auto func(T &val) ->decltype(foo(val))
 {
     return foo(val);
 }
+
+} // === compiling unit namespace end
 
 void trailing_return_type_main()
 {

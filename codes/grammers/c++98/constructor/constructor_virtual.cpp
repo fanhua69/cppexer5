@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-11-14.
 //
-#include <iostream>
-#include <string>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class Dog3
 {
@@ -38,6 +26,8 @@ public:
     virtual void bark() override { cout << "I am a yellow dog" << endl;}
     virtual ~YellowDog3() { cout << "Yellow dog destructed" << endl; }
 };
+
+} // === compiling unit namespace end
 
 void constructor_virtual_main()
 {

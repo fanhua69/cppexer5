@@ -4,27 +4,11 @@
 //
 //  Created by hua fan on 2025-01-02.
 //
-#include <coroutine>
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <concepts>
-#include <exception>
-#include <ranges>
-#include <algorithm>
-#include <vector>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 struct ReturnObject_a
 {
@@ -54,6 +38,8 @@ ReturnObject_a counter(std::coroutine_handle<> *continuation_out)
     std::cout << "counter: " << i << std::endl;
   }
 }
+
+} // === compiling unit namespace end
 
 void concurrency_coroutines_coroutines_main()
 {

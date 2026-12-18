@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-02-24.
 //
-#include <stdio.h>
-#include <variant>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 enum MyEnum : char
 {
@@ -38,6 +25,8 @@ enum class MyEnum2: char
 };
 
 MyEnum me{3};
+
+} // === compiling unit namespace end
 
 void enum_main()
 {
@@ -65,7 +54,6 @@ void enum_main()
         cout << "no con" << endl;
     }
 
-
     std::set<int> n;
     n.contains(1);
 
@@ -75,6 +63,4 @@ void enum_main()
     cout << "index:" << v2.index() << endl;
     cout << get<float> (v2) << endl;
 }
-
-
 

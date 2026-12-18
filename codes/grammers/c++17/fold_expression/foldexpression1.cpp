@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2025-06-26.
 //
-#include <iostream>
-#include "foldexpression1.h"
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename ... Args>
 void test (Args... args)
@@ -31,6 +18,8 @@ void test (Args... args)
     cout << (... + args) << endl;
     cout << (args + ...) << endl;
 }
+
+} // === compiling unit namespace end
 
 void foldexpression1_main()
 {

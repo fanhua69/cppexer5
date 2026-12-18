@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2023-08-10.
 //
-#include <stdio.h>
-#include <unordered_set>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 string findLongestSubString(const string &s)
 {
@@ -66,6 +54,8 @@ string findLongestSubString(const string &s)
 
     return s.substr(longestStart, longestEnd - longestStart + 1);
 }
+
+} // === compiling unit namespace end
 
 void findSubString_main()
 {

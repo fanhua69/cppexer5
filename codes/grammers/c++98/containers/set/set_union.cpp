@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2023-08-13.
 //
-#include <stdio.h>
-#include "print.h"
-#include <algorithm>
-#include <iterator>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void set_union_test()
 {
@@ -32,13 +19,11 @@ void set_union_test()
     c.resize(a.size() + b.size());
     std::set_union(a.begin(),a.end(), b.begin(), b.end(), c.begin());
 
-
     vector<int> d;
     std::copy(a.begin(), a.end(), std::back_inserter(d));
     std::copy(b.begin(), b.end(), std::back_inserter(d));
 
     printc(d);
-
 
     vector<int> e;
     e.resize(a.size() + b.size());
@@ -54,6 +39,8 @@ void set_union_test()
     printc(f);
 
 }
+
+} // === compiling unit namespace end
 
 void set_union_main()
 {

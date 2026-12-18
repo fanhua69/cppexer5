@@ -4,27 +4,14 @@
 //
 //  Created by hua fan on 2023-12-26.
 //
-#include <stdio.h>
-#include <iostream>
-#include <type_traits>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 #pragma pack(push, 1)
 #pragma pack(show)
+
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 struct A
 {
@@ -33,6 +20,8 @@ struct A
     char d[11];
     char c;
 };
+
+} // === compiling unit namespace end
 
 #pragma pack(pop)
 

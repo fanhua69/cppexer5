@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2023-09-03.
 //
-#include <stdio.h>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <iostream>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <int N>
 int multipleN(int x)
@@ -36,9 +24,10 @@ public:
     double d;
 };
 
+} // === compiling unit namespace end
+
 void templates_templates_main()
 {
-
 
     ts *pp = (ts*)malloc(sizeof(ts)  * 1000);
     for(int  i =0; i<1000; i++)
@@ -54,7 +43,6 @@ void templates_templates_main()
     }
 
     cout << pp << endl;
-
 
 }
 

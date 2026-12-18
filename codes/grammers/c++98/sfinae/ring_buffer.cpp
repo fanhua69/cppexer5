@@ -4,27 +4,12 @@
 //
 //  Created by hua fan on 2025-10-24.
 //
-#include <vector>
-#include <optional>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <iostream>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
+
 template <typename T>
 class RingBuffer
 {
@@ -54,7 +39,6 @@ public:
         return d;
     }
     
-    
 protected:
     
     int m_head;
@@ -63,7 +47,7 @@ protected:
     int m_capacity;
 };
 
-}
+} // === compiling unit namespace end
 
 void ring_buffer_main()
 {

@@ -4,23 +4,13 @@
 //
 //  Created by hua fan on 2025-07-22.
 //
-#include <iostream>
-#include <algorithm>
-#include <vector>
-#include "print.h"
-#include <list>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void non_modifiers_main()
 {
@@ -66,7 +56,5 @@ void non_modifiers_main()
     
     //bool b3 = std::lexicographical_compare3way(v.begin(), v.end(), v2.begin(), v2.end());
     //print(b3);
-    
-    
     
 }

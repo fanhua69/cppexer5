@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-02-17.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename T, typename U = int, U N = 0>
 struct FooFunc
@@ -34,6 +22,8 @@ void func(T a)
     cout << a << endl;
 
 }
+
+} // === compiling unit namespace end
 
 void func_template_main()
 {

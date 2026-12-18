@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-02-24.
 //
-#include <stdio.h>
-#include <variant>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template<class... Ts>
 struct overloaded : Ts...
@@ -31,7 +18,6 @@ struct overloaded : Ts...
 
 template<class... Ts>
 overloaded(Ts...)->overloaded<Ts...>;
-
 
 struct mystruct
 {
@@ -43,6 +29,8 @@ struct mystruct getStruct()
 {
     return {1,"swrwer"};
 }
+
+} // === compiling unit namespace end
 
 void visit_main()
 {
@@ -69,7 +57,6 @@ void visit_main()
     m[1] = "adfwd";
     m[2] = "dsfasdfsdaf";
 
-
     for (auto [k, v]: m)
     {
         m[k] = "sadfdsaf323423";
@@ -79,7 +66,5 @@ void visit_main()
     const auto &[a, b] = getStruct();
     cout << a << ", " << b <<endl;
 
-
 }
-
 

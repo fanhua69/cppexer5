@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2023-08-10.
 //
-#include <stdio.h>
-#include <variant>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 struct variantState
 {
@@ -29,7 +16,9 @@ struct variantState
     int i;
 };
 
-void variant_variant_main()
+} // === compiling unit namespace end
+
+void std_variant_variant_main()
 {
     std::variant<std::monostate, variantState> a;
 
@@ -48,13 +37,11 @@ void variant_variant_main()
     std::cout << "std::hash: " << std::hex << std::showbase
     << std::hash<std::monostate>{}(std::monostate{}) << '\n';
 
-
     std::variant<int, long,char> s;
     s=(long)65;
 
    // cout << std::dec << get<int>(s) << endl;
     cout << std::dec << get<long> (s) << endl;
     
-
 }
 

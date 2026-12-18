@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-01-14.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 double func1(char c) noexcept(false)
 {
@@ -28,6 +16,8 @@ double func1(char c) noexcept(false)
     throw(1);
     return 0;
 }
+
+} // === compiling unit namespace end
 
 void lambda_main()
 {
@@ -44,7 +34,6 @@ void lambda_main()
         cout << "what " << endl;
     }
 
-
     auto res = std::make_unique<int>(1);
 
     auto add = [v1 = 10, v2= std::move(res)](int  x, int &y)mutable ->int
@@ -52,7 +41,6 @@ void lambda_main()
                     x+=30;
                     return x + y + v1 + (*v2);
                 };
-
 
     int a = 0;
     auto f2 = [=]() mutable

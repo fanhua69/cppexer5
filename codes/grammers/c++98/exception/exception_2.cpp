@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-02-10.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void may_throw()
 {
@@ -43,6 +31,8 @@ auto block_throw = [] noexcept
     no_throw();
 };
 
+} // === compiling unit namespace end
+
 void exception_2_main()
 {
     cout << boolalpha << noexcept(may_throw()) << endl
@@ -50,7 +40,5 @@ void exception_2_main()
     << noexcept(non_block_throw()) << endl
     << noexcept(block_throw()) << endl;
 
-
 }
-
 

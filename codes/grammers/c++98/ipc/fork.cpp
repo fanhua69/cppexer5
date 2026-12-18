@@ -1,23 +1,12 @@
-#include <unistd.h>
-#include <sys/wait.h>
-#include <cstdio>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
+#include "headers.h"
 
-using namespace std;
+#include <unistd.h>  // fork getpid getppid _exit
+#include <sys/wait.h>  // waitpid
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void fork_main()
 {

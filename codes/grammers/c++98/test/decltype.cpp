@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-10-26.
 //
-#include <iostream>
-#include <algorithm>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <variant>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <size_t n, typename... T>
 constexpr std::variant<T...> _tuple_index(const std::tuple<T...>& tpl, size_t i)
@@ -50,9 +37,10 @@ int testDecltype()
     auto t = make_tuple<int, int , int > (1,2,3);
     std::cout << tuple_index(t, i) << std::endl;
 
-
     return 0;
 }
+
+} // === compiling unit namespace end
 
 void decltype_main()
 {

@@ -4,27 +4,12 @@
 //
 //  Created by hua fan on 2025-11-10.
 //
-#include <iostream>
-#include <variant>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
+
 class Base
 {
 public:
@@ -65,7 +50,7 @@ public:
 
 };
 
-}
+} // === compiling unit namespace end
 
 void testhiding_main()
 {
@@ -78,8 +63,6 @@ void testhiding_main()
     Base * p = &d;
     p->func();
     p->func(1,2,4);
-    
-
     
     Add a;
     cout << a(12,12) << endl;

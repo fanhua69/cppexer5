@@ -4,27 +4,11 @@
 //
 //  Created by hua fan on 2025-10-03.
 //
-#include <iostream>
-#include <functional>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace {
-
+namespace // === compiling unit namespace start
+{
 
 class test
 {
@@ -37,7 +21,6 @@ public:
         cout << "test destructor" << endl;
     }
     
-    
     void show(int n)
     {
         cout << n << endl;
@@ -46,8 +29,7 @@ public:
     int operator()(int a, int b){return a + b;}
 };
 
-
-}
+} // === compiling unit namespace end
 
 void function_pointer_main()
 {
@@ -56,7 +38,6 @@ void function_pointer_main()
     auto bf = std::bind(&test::show, &a, std::placeholders::_1);
     bf(123);
     
-
     std::function<int(int,int)> f = test{};
     
     auto f2 = f;

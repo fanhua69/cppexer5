@@ -4,26 +4,13 @@
 //
 //  Created by hua fan on 2024-01-01.
 //
-#include <stdio.h>
-#include <mutex>
-#include <thread>
-#include <shared_mutex>
-#include <chrono>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <iostream>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+#include <shared_mutex> //
+
+namespace // === compiling unit namespace start
+{
 
 std::shared_mutex mutex_;  // since c++17
 std::mutex mutex_screen;
@@ -86,6 +73,8 @@ void write()
             break;
     }
 }
+
+} // === compiling unit namespace end
 
 void shared_lock_main()
 {

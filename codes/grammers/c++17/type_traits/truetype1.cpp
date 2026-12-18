@@ -4,26 +4,6 @@
 //
 //  Created by hua fan on 2025-10-12.
 //
-#include <iostream>
-#include <type_traits>
-#include <unordered_map>
-#include <vector>
-#include <map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
-
-namespace {
 
 //template<typename T>
 //void check (T, std::true_type)
@@ -46,6 +26,10 @@ namespace {
 //        cout << "false " << endl;
 //}
 
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template<typename T>
 void check( T t)
@@ -142,7 +126,7 @@ string shrink(const string &s)
     return st;
 }
 
-}
+} // === compiling unit namespace end
 
 void truetype1_main()
 {

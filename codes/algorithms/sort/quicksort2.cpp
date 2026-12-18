@@ -4,29 +4,17 @@
 //
 //  Created by hua fan on 2025-11-25.
 //
-#include <iostream>
-#include <vector>
-#include <algorithm> // for std::swap
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
-
-namespace {
 // ---------------- Partition 函数 ----------------
 // Lomuto partition：以 arr[high] 作为 pivot
 // 功能：把数组分成两部分，左边 <= pivot，右边 > pivot
 // 返回 pivot 最终位置
+
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
 int partition(vector<int>& arr, int low, int high) {
     int pivot = arr[high];      // 选择最后一个元素作为 pivot
     int i = low - 1;            // i 指向小于等于 pivot 的最后一个元素
@@ -67,10 +55,10 @@ void quicksort(vector<int>& arr, int low, int high) {
     quicksort(arr, pi + 1, high);    // 递归右半部分
 }
 
-}
+} // === compiling unit namespace end
 
 // ---------------- 主函数测试 ----------------
-int quicksort2_main() {
+void quicksort2_main() {
     vector<int> arr = {3, 6, 8, 10, 1, 2, 1, 5};
     
     cout << "原数组: ";
@@ -83,6 +71,5 @@ int quicksort2_main() {
     for(int x : arr) cout << x << " ";
     cout << endl;
 
-    return 0;
 }
 

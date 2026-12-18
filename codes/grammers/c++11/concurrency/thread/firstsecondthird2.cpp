@@ -4,30 +4,15 @@
 //
 //  Created by hua fan on 2024-12-13.
 //
-#include <condition_variable>
-#include <iostream>
-#include <thread>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 std::mutex g_mt;
 std::condition_variable cv_third;
 int order3 = 0;
-
 
 class FooSecond
 {
@@ -71,6 +56,8 @@ public:
         cv_third.notify_all();
     }
 };
+
+} // === compiling unit namespace end
 
 void firstsecondthird2_main()
 {

@@ -4,34 +4,16 @@
 //
 //  Created by hua fan on 2025-09-23.
 //
-#include <iostream>
-#include <future>
-#include <thread>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
 
 int work()
 {
     return 11;
 }
-
 
 void func1(std::packaged_task<int()> && task)
 {
@@ -44,7 +26,7 @@ void func_future(std::future<int> && f)
     cout << a << endl;
 }
 
-}
+} // === compiling unit namespace end
 
 void pachaged_tasl2_main()
 {

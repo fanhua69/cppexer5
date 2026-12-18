@@ -4,30 +4,19 @@
 //
 //  Created by hua fan on 2024-01-05.
 //
-#include <stdio.h>
-#include <memory>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 auto f(std::unique_ptr<int> ptr)
 {
     *ptr = 32;
     return ptr;  // This is valid since "copy elision"
 }
+
+} // === compiling unit namespace end
 
 void unique_pointer_main()
 {

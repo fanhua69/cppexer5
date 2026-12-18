@@ -4,25 +4,11 @@
 //
 //  Created by hua fan on 2023-12-31.
 //
-#include <stdio.h>
-#include <mutex>
-#include <list>
-#include <thread>
-#include <chrono>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 list<int> test_list;
 
@@ -56,6 +42,8 @@ void out_list()
         }
     }
 }
+
+} // === compiling unit namespace end
 
 void mutex_main()
 {

@@ -4,26 +4,8 @@
 //
 //  Created by hua fan on 2025-09-08.
 //
-#include <iostream>
-#include <shared_mutex>
-#include <condition_variable>
-#include <thread>
-#include <chrono>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
 using namespace std::chrono_literals;
 

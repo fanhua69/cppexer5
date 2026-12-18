@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2023-12-27.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 enum class Animals
 {
@@ -35,6 +23,8 @@ enum class Birds
     Duck,
     Chicken
 };
+
+} // === compiling unit namespace end
 
 void enumclass_main()
 {

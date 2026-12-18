@@ -4,27 +4,13 @@
 //
 //  Created by hua fan on 2024-02-07.
 //
-#include <stdio.h>
-#include <filesystem>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace file_system
+namespace // === compiling unit namespace start
 {
+
+} // === compiling unit namespace end
 
 void filesystem_path_main()
 {
@@ -33,6 +19,4 @@ void filesystem_path_main()
 
     cout << sp.string() << endl;
     cout << sp.root_name() << endl;
-}
-
 }

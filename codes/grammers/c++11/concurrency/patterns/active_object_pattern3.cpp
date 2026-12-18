@@ -4,29 +4,11 @@
 //
 //  Created by hua fan on 2025-01-01.
 //
-#include <iostream>
-#include <mutex>
-#include <condition_variable>
-#include <thread>
-#include <queue>
-#include <functional>
-#include <future>
-#include <utility>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class ActiveObjectQueue3
 {
@@ -98,7 +80,6 @@ public:
                 }
             );
 
-            
             std::future<ReturnType> fu = t->get_future();
 
             std::function<void()> f = [t, args...]() {(*t)();};
@@ -106,8 +87,6 @@ public:
             queue_.enqueue(f);
             return fu;
         }
-
-
 
     protected:
         ActiveObjectQueue3 queue_;
@@ -121,6 +100,8 @@ int add_3(int a, int b)
     return a + b;
 }
 
+} // === compiling unit namespace end
+
 void active_object_pattern3_main()
 {
     ActiveObject3 a;
@@ -128,6 +109,5 @@ void active_object_pattern3_main()
     auto f2 = a.submit(add_3, 3,3);
     cout << f1.get() << endl;
     cout << f2.get() << endl;
-
 
 }

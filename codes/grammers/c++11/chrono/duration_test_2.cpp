@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-01-01.
 //
-#include <stdio.h>
-#include <chrono>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 static void foo()
 {
@@ -29,6 +17,8 @@ static void foo()
         int n = i * 234 *2314 * 324;
     }
 }
+
+} // === compiling unit namespace end
 
 void duration_test_2_main()
 {

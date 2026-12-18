@@ -4,28 +4,13 @@
 //
 //  Created by hua fan on 2024-01-25.
 //
-#include <stdio.h>
-#include <vector>
-#include <ranges>
-#include <algorithm>
-#include <tuple>
-#include <string>
-#include <iomanip>
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 // std::views c++20
+
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename T>
 void printv( T& t)
@@ -36,6 +21,8 @@ void printv( T& t)
     }
     cout << endl;
 }
+
+} // === compiling unit namespace end
 
 void view1_main()
 {
@@ -66,7 +53,6 @@ void view1_main()
     static_assert(nullptr == e.end());
     static_assert( 0 == 0);
 
-
     constexpr std::ranges::single_view sv1{3.1515};
 
     static_assert(sv1);
@@ -77,14 +63,10 @@ void view1_main()
     cout << sv1.size() << endl;
     cout << std::distance(sv1.begin(), sv1.end()) << endl;
 
-
     string str{"C++\"20"};
     cout << std::quoted(str) << endl;
     std::ranges::single_view sv2{std::move(str)};
     cout << std::quoted(*sv2.data()) << endl;
-
-
-
 
 }
 

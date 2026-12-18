@@ -4,30 +4,13 @@
 //
 //  Created by hua fan on 2025-01-08.
 //
-#include <vector>
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <algorithm>
-#include <variant>
-#include <array>
-#include <any>
-#include <ranges>
-#include <print>
-#include <chrono>
-#include <list>
-#include <set>
-#include <stdio.h>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
 
-using namespace std;
+#include "headers.h"
 
 using namespace std::chrono_literals;
+
+namespace // === compiling unit namespace start
+{
 
 class ParentClass
 {
@@ -71,12 +54,12 @@ void testTemplate(Args ...args)
     m = (args + ... + 2);
     cout << m << ", " << n << endl;
 
-
-
     cout << n << endl;
 
     ((cout << args << ", " ), ...);
 }
+
+} // === compiling unit namespace end
 
 namespace std::ranges
 {
@@ -87,6 +70,9 @@ namespace std::ranges
         ranges::end(t);
     };
 };
+
+namespace // === compiling unit namespace start
+{
 
 template <typename T>
 requires std::ranges::range2<T> && (sizeof(T) > 2)
@@ -121,7 +107,12 @@ void func()
     typename T::value_type x;
 }
 
+} // === compiling unit namespace end
+
 using namespace std::chrono;
+
+namespace // === compiling unit namespace start
+{
 
 class TestIni
 {
@@ -157,6 +148,8 @@ string trim(string s)
     return v;
 }
 
+} // === compiling unit namespace end
+
 void NCRTest_main()
 {
     std::bitset<16> ss("00000000");
@@ -166,9 +159,6 @@ void NCRTest_main()
     cout << ss << endl;
     ss ^= ss2;
     cout << ss << endl;
-
-
-
 
 }
 

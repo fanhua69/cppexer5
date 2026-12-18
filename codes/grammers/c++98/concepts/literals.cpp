@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-02-11.
 //
-#include <stdio.h>
-#include <iostream>
-#include <string>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 std::string operator "" _Pound (const char *p1, size_t l)
 {
@@ -36,6 +24,8 @@ long double operator "" _mg (long double x)
 {
     return  x / 1000;
 }
+
+} // === compiling unit namespace end
 
 void literals_main()
 {

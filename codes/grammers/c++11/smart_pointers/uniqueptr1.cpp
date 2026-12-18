@@ -4,33 +4,11 @@
 //
 //  Created by hua fan on 2023-11-12.
 //
-#include <stdio.h>
-#include <memory>
-#include <list>
-#include <sstream>
-#include <regex>
-#include "math.h"
-#include <iomanip>
-#include <bitset>
-#include <cassert>
-#include <cstddef>
-#include <iostream>
-#include <stdlib.h>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <queue>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class A
 {
@@ -104,6 +82,8 @@ B getb()
     return B("test get b");
 }
 
+} // === compiling unit namespace end
+
 void uniqueptr1_main()
 {
 
@@ -125,7 +105,6 @@ void uniqueptr1_main()
     }
 
     free(p);
-
 
     std::unique_ptr<int> p1 = std::make_unique<int>(10);
     cout << *p1 << endl;

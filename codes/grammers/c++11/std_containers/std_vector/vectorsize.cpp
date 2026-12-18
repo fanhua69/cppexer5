@@ -4,28 +4,14 @@
 //
 //  Created by hua fan on 2023-09-01.
 //
-#include <stdio.h>
-#include <algorithm>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
 extern int g_exerterna ;
 
-namespace
+namespace // === compiling unit namespace start
 {
+
 struct Sum
 {
     int all;
@@ -34,7 +20,8 @@ struct Sum
         all+=x;
     }
 };
-}
+
+} // === compiling unit namespace end
 
 void vectorsize_main()
 {

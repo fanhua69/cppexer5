@@ -4,27 +4,10 @@
 //
 //  Created by hua fan on 2025-09-16.
 //
-#include <iostream>
-#include <thread>
-#include <mutex>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
 
 thread_local int tls_counter = 0;
@@ -50,8 +33,7 @@ void worker(int id)
     }
 }
 
-
-}
+} // === compiling unit namespace end
 
 void thread_local_main()
 {

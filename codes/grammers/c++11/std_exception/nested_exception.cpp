@@ -4,25 +4,11 @@
 //
 //  Created by hua fan on 2026-12-03.
 //
-#include <exception>
-#include <iostream>
-#include <stdexcept>
-#include <string>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void print_exception_chain(const std::exception& e, int depth = 0) {
     std::cerr << std::string(depth * 2, ' ') << "Exception: " << e.what() << '\n';
@@ -54,6 +40,8 @@ void high_level_service() {
         std::throw_with_nested(std::runtime_error("entitlement snapshot load failed"));
     }
 }
+
+} // === compiling unit namespace end
 
 void nested_exception_main() {
     try {

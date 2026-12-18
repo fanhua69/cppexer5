@@ -4,29 +4,12 @@
 //
 //  Created by hua fan on 2025-10-01.
 //
-#include <iostream>
-#include <functional>
-#include <mutex>
-#include <semaphore>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
+
 class myfunctor
 {
 public:
@@ -39,7 +22,8 @@ public:
 
 std::mutex mt, mt2;
 std::counting_semaphore<3> sem(3);
-}
+
+} // === compiling unit namespace end
 
 void function1_main()
 {
@@ -51,14 +35,10 @@ void function1_main()
     std::apply([](auto a, auto b, auto c) { cout << a + b + c << endl;}, t);
     std::apply([](auto a, auto b, auto c) { cout << a + b + c << endl;}, t);
 
-
     std::apply([](auto&&... elems) { ((cout << elems ),...);}, t);
     
     std::pair<int,int> p  = {1,2};
     auto p2 = std::make_pair(1,3);
     std::apply([](auto a, auto b){cout << a << b << endl;}, p2);
-    
-    
-    
     
 }

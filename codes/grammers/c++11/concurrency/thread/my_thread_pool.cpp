@@ -4,30 +4,10 @@
 //
 //  Created by hua fan on 2024-02-06.
 //
-#include <stdio.h>
-#include <thread>
-#include <functional>
-#include <chrono>
-#include <queue>
-#include <mutex>
-#include <memory>
-#include <vector>
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace concurrency
+namespace // === compiling unit namespace start
 {
 
 std::mutex queue_mutex;
@@ -35,17 +15,14 @@ std::mutex cout_mutex;
 std::condition_variable cond_work_ready;
 std::mutex work_ready_mutex;
 
-
 void print(string s)
 {
     std::lock_guard<std::mutex> g(cout_mutex);
     cout << s << endl;
 }
 
-
 using F_Q = std::queue<std::function<void()>>;
 F_Q g_queue;
-
 
 void thread_func(int n)
 {
@@ -75,7 +52,6 @@ void thread_func(int n)
     }
 }
 
-
 class myThread : public std::thread
 {
 public:
@@ -96,6 +72,8 @@ void work_func(int n)
     print( "working...: " + std::to_string(n));
     std::this_thread::sleep_for(chrono::seconds(1));
 }
+
+} // === compiling unit namespace end
 
 void my_thread_pool_main()
 {
@@ -118,4 +96,4 @@ void my_thread_pool_main()
         tp.m_threads.back().join();
     }
 }
-}
+

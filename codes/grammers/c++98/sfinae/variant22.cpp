@@ -4,24 +4,13 @@
 //
 //  Created by hua fan on 2025-10-24.
 //
-#include <iostream>
-#include <variant>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void variant22_main()
 {
@@ -36,7 +25,6 @@ void variant22_main()
         cout << v.index() << endl;
         auto s= std::get<1>(v);
         
-        
         std::visit([](auto && x){
             cout << x << endl;
         }, v);
@@ -50,8 +38,5 @@ void variant22_main()
     {
         
     }
-    
-    
-    
     
 }

@@ -4,29 +4,11 @@
 //
 //  Created by hua fan on 2025-09-15.
 //
-#include <iostream>
-#include <queue>
-#include <functional>
-#include <mutex>
-#include <thread>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace {
+namespace // === compiling unit namespace start
+{
 
 template <typename T>
 class BlockingQueue
@@ -63,7 +45,6 @@ public:
         return data;
     }
     
-  
     void shutdown()
     {
         {
@@ -90,9 +71,6 @@ std::mutex m_coutmt;
 
 std::atomic<int> m_doneJob = 0;
 std::mutex m_doneJobMutex;
-
-
-
 
 void producer()
 {
@@ -126,8 +104,7 @@ void consumer()
     }
 }
 
-
-}
+} // === compiling unit namespace end
 
 void BlockingQueue_main()
 {
@@ -136,7 +113,6 @@ void BlockingQueue_main()
     {
         ps.emplace_back(producer);
     }
-    
     
     for(int i = 0 ; i < 4; ++i)
     {

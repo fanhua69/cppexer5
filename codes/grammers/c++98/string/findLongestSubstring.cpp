@@ -4,29 +4,15 @@
 //
 //  Created by hua fan on 2024-11-23.
 //
-#include <string>
-#include <vector>
-#include <set>
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 string longestSubString;
 
 auto updateString = [](auto b, auto e){ string s(b,e); if (s.length() > longestSubString.length()) longestSubString = s;};
-
-
 
 string findLongestSubString(string &s)
 {
@@ -54,6 +40,8 @@ string findLongestSubString(string &s)
     return string(b,e);
 
 }
+
+} // === compiling unit namespace end
 
 void findLongestSubstring_main()
 {

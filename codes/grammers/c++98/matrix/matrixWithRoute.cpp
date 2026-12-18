@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2023-08-13.
 //
-#include <stdio.h>
-#include "print.h"
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 vector<vector<pair<int,int>>>
 getRoutes( const vector<vector<bool>> &matrix,
@@ -53,6 +41,8 @@ getRoutes( const vector<vector<bool>> &matrix,
     return rs;
 }
 
+} // === compiling unit namespace end
+
 void matrixWithRoute_main()
 {
     vector<vector<bool>> a{{true, true, true},
@@ -65,7 +55,6 @@ void matrixWithRoute_main()
 
     printc(result);
     cout << endl;
-
 
     vector<pair<int,int>> v{{1,2},{2,3},{3,4}};
     printc(v);

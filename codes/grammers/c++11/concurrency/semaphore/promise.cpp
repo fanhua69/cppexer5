@@ -4,26 +4,11 @@
 //
 //  Created by hua fan on 2024-01-08.
 //
-#include <stdio.h>
-#include <future>
-#include <chrono>
-#include <numeric>
-#include <vector>
-#include <thread>
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void Accumulate(std::vector<int>::iterator first,
                 std::vector<int>::iterator last,
@@ -47,6 +32,8 @@ void do_work2(std::future<int> &fun)
     auto iVal = fun.get();
     cout << "got data : " << iVal << endl;
 }
+
+} // === compiling unit namespace end
 
 void promise_main()
 {

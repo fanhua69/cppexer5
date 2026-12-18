@@ -4,25 +4,13 @@
 //
 //  Created by hua fan on 2024-01-17.
 //
-#include <stdio.h>
-#include <iostream>
-#include <ranges>
-#include <numeric>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void filter_view_main()
 {
@@ -33,7 +21,6 @@ void filter_view_main()
                | std::views::filter(even)
                | std::views::transform(square))
         std::cout << i << ' ';
-
 
     auto v = std::views::iota(1,11);
     cout << typeid(v).name() << endl;
@@ -52,7 +39,5 @@ void filter_view_main()
         cout << i << ", ";
     cout << endl;
 
-
 }
-
 

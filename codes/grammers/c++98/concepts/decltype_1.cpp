@@ -4,23 +4,13 @@
 //
 //  Created by hua fan on 2024-02-17.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void decltype_1_main()
 {
@@ -40,7 +30,6 @@ void decltype_1_main()
     cout <<n << ", " << r1 << ", " << r3 << endl;
     cout << typeid(r3).name() << endl;
 
-
     /////////////////////////////////////////
     ///
     const int n1 = 0;
@@ -50,18 +39,13 @@ void decltype_1_main()
     decltype(n1) n3 = 20;
     //    n3 = 5;  // doesn't compile
 
-
     // Pointers:
     const int *p1 = &n1;
 
     auto p2 = p1;
     //     *p2 = 77; don't compile
 
-
-
     decltype(p1) p3 = p1;
     // *p3 = 19; don't compile
-
-
 
 }

@@ -4,24 +4,13 @@
 //
 //  Created by hua fan on 2025-10-22.
 //
-#include <iostream>
-#include <ranges>
-#include <algorithm>
-#include <vector>
-#include "print.h"
-#include <list>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void ranges4_main()
 {

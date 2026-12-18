@@ -4,26 +4,13 @@
 //
 //  Created by hua fan on 2024-12-21.
 //
-#include <iostream>
-#include <vector>
-#include <mutex>
-#include <thread>
-#include <unistd.h>
-#include <chrono>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+#include <unistd.h>  // pipe read write
+
+namespace // === compiling unit namespace start
+{
 
 std::mutex mtx_pipe;
 
@@ -33,8 +20,6 @@ bool has_value = false;
 string data_pipe  = "";
 
 std::condition_variable cv_pipe;
-
-
 
 void write_pipe()
 {
@@ -55,7 +40,6 @@ void write_pipe()
         std::this_thread::sleep_for(100ms);
 
     }
-
 
 }
 
@@ -82,6 +66,8 @@ void read_pipe()
     }
 }
 
+} // === compiling unit namespace end
+
 void pipeline_main()
 {
     if(pipe(p) < 0 )
@@ -94,6 +80,5 @@ void pipeline_main()
     th2.join();
 
     string s = "abba";
-
 
 }

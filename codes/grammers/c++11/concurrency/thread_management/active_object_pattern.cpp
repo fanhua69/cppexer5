@@ -4,31 +4,14 @@
 //
 //  Created by hua fan on 2025-05-30.
 //
-#include <iostream>
-#include <thread>
-#include <queue>
-#include <mutex>
-#include <condition_variable>
-#include <functional>
-#include <atomic>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 // Activation Queue:
+
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
 class ActivationQueue
 {
 private:
@@ -124,8 +107,10 @@ public:
     }
 };
 
+} // === compiling unit namespace end
+
 // Test
-int active_object_main3()
+void thread_management_active_object_pattern_main()
 {
     ActiveObject ao;
     for(int i = 0; i < 5; ++i)
@@ -134,9 +119,5 @@ int active_object_main3()
     }
     
     std::this_thread::sleep_for(std::chrono::seconds(1));
-    return 0;
 }
 
-void ActiveObjectPattern_main()
-{
-}

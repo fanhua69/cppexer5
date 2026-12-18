@@ -4,26 +4,10 @@
 //
 //  Created by hua fan on 2024-02-05.
 //
-#include <stdio.h>
-#include <atomic>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace concurrency
+namespace // === compiling unit namespace start
 {
 
     struct A
@@ -33,10 +17,10 @@ namespace concurrency
         long long z;
     };
 
-    void atomic_2_main()
-    {
-        std::atomic<A> a;
-        cout << std::boolalpha << a.is_lock_free() << endl;
-    }
+} // === compiling unit namespace end
 
+void atomic_2_main()
+{
+    std::atomic<A> a;
+    cout << std::boolalpha << a.is_lock_free() << endl;
 }

@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2023-12-27.
 //
-#include <stdio.h>
-#include <functional>
-#include <algorithm>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void foo()
 {
@@ -34,6 +21,8 @@ void foo()
         cout << e.what() << endl;
     }
 }
+
+} // === compiling unit namespace end
 
 void throw_main_main()
 {

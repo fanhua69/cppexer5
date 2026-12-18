@@ -4,25 +4,11 @@
 //
 //  Created by hua fan on 2024-05-04.
 //
-#include <stdio.h>
-#include <thread>
-#include <future>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 int threadF()
 {
@@ -44,6 +30,8 @@ void thread1(packaged_task<int()> t)
     t();
 }
 
+} // === compiling unit namespace end
+
 void packeged_task_main()
 {
     std::packaged_task<int()> t(threadF);
@@ -51,7 +39,6 @@ void packeged_task_main()
 
     std::thread t2(thread2, std::move(f));
     std::thread t1(thread1, std::move(t));
-
 
     t2.join();
     t1.join();

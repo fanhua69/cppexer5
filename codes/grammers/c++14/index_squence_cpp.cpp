@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-03-30.
 //
-#include <stdio.h>
-#include <string>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename T>
 int  PrintArg(const T& t)
@@ -38,6 +26,8 @@ void ShowList(Args... args)
         cout << a << endl;
     }
 }
+
+} // === compiling unit namespace end
 
 void index_squence_cpp_main()
 {

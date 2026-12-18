@@ -4,27 +4,13 @@
 //
 //  Created by hua fan on 2023-08-21.
 //
-#include <stdio.h>
-#include <chrono>
-#include <thread>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
 using namespace std::chrono;
 
+namespace // === compiling unit namespace start
+{
 
 void f()
 {
@@ -39,7 +25,6 @@ void durationTest()
     time_t t = system_clock::to_time_t(p1);
     cout << "done" << endl;
     cout << ctime(&t) << endl;
-
 
     for(int i = 0; i <10000000; i++)
     {
@@ -68,19 +53,16 @@ void durationTest()
     duration<double, milli> fp_ms2 = t2 - t1;
     cout << "milli fp_ms: " << fp_ms2.count() <<  endl;
 
-
     duration<double, centi> fp_ms3 = t2 - t1;
     cout << "centi fp_ms: " << fp_ms3.count() <<  endl;
 
     duration<double, ratio<1, 1>> fp_ms4= t2-t1;
     cout << "1 fp_ms: " << fp_ms4.count() <<  endl;
 
-
     auto d1 = t2-t1;
 
     cout << "type: " << typeid(d1).name() << endl;
     cout << "count:" << d1.count() << endl;
-
 
     duration<double> d22 = t2-t1;
     cout <<"secondd:" << d22.count() << endl;
@@ -92,11 +74,11 @@ void durationTest()
     seconds ds = da;
     cout << "seconds: " << ds.count() << endl;
 
-
     std::this_thread::sleep_for(11113ms);
 
-    
 }
+
+} // === compiling unit namespace end
 
 void chronoDuration_main()
 {

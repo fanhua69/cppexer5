@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-06-02.
 //
-#include <stdio.h>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <iostream>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename H>
 concept Heap = requires(H& h, const H& ch)
@@ -72,7 +60,6 @@ double findMedianSortedArrays(vector<int>& a, vector<int>& b)
         }
     }
     
-
     int r = ltc - left - 2;
     int dla = left == -1           ? INT_MIN : a[left];
     int dlb = r    == -1           ? INT_MIN : b[r];
@@ -89,6 +76,8 @@ double findMedianSortedArrays(vector<int>& a, vector<int>& b)
     }
 }
 
+} // === compiling unit namespace end
+
 void findMedianOfSortedArrays_main()
 {
     vector<int> v1, v2;
@@ -99,7 +88,6 @@ void findMedianOfSortedArrays_main()
     d = findMedianSortedArrays(v1, v2);
     cout << d << endl;
 
-    
     v1 = {1,2,3};
     v2 = {100};
     d = findMedianSortedArrays(v1, v2);

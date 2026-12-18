@@ -4,28 +4,13 @@
 //
 //  Created by hua fan on 2023-08-25.
 //
-#include <stdio.h>
-#include <chrono>
-#include <memory>
-#include <thread>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
 using namespace std::chrono;
 
+namespace // === compiling unit namespace start
+{
 
 class node
 {
@@ -128,6 +113,8 @@ void printList(datalist &dl)
     }
     cout << endl;
 }
+
+} // === compiling unit namespace end
 
 void dataflow_main()
 {

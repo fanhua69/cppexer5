@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-01-29.
 //
-#include <stdio.h>
-#include <map>
-#include <string>
-#include <iostream>
-#include <vector>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename Key, typename Value, typename F>
 void update(std::map<Key,Value> &m, F foo)
@@ -34,6 +22,8 @@ struct Point
     int y;
 
 };
+
+} // === compiling unit namespace end
 
 namespace std
 {

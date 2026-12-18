@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-12-17.
 //
-#include <vector>
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 int solve2(  vector<int>& A, vector<int>& B, int k)
 {
@@ -140,6 +128,8 @@ int solve2_optimized(vector<int>& A, vector<int>& B, int k)
 {
     return kth(A, 0, B, 0, k);
 }
+
+} // === compiling unit namespace end
 
 void findKthSmalledIn2Sorted_2_main()
 {

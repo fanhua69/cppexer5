@@ -1,20 +1,7 @@
-#include <stdio.h>
-#include <string>
-#include <utility>
-#include <algorithm>
-#include <iostream>
-#include <vector>
-#include <deque>
-#include <stack>
-#include <list>
-#include <map>
-#include <set>
-#include <unordered_map>
-#include <unordered_set>
-#include <chrono>
-#include "print.h"
+#include "headers.h"
 
-using namespace std;
+namespace // === compiling unit namespace start
+{
 
 static vector<int> topological_sort(int n, const vector<vector<int>> & graph)
 {
@@ -57,6 +44,8 @@ static vector<int> topological_sort(int n, const vector<vector<int>> & graph)
         return {};
     return result;
 }
+
+} // === compiling unit namespace end
 
 void kahn_algorithm_main()
 {

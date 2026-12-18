@@ -4,25 +4,11 @@
 //
 //  Created by hua fan on 2024-01-08.
 //
-#include <stdio.h>
-#include <future>
-#include <chrono>
-#include <thread>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 bool is_prime(int x)
 {
@@ -36,6 +22,8 @@ bool is_prime(int x)
 
     return true;
 }
+
+} // === compiling unit namespace end
 
 void future_main()
 {
@@ -61,13 +49,11 @@ void future_main()
     cout << "checking , please wait";
     std::chrono::milliseconds span(10);
 
-
     while(fut.wait_for(span) == std::future_status::timeout)
     {
         cout << "." << std::flush;;
     }
      cout << endl;
-
 
     status = fut.wait_for(std::chrono::milliseconds(1));
 
@@ -100,6 +86,5 @@ void future_main()
     }
 
     cout << "\n444444443 " << (x ? "is " : "is not ") << " prime .\n";
-
 
 }

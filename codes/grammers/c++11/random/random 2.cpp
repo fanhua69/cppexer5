@@ -4,26 +4,6 @@
 //
 //  Created by hua fan on 2024-01-28.
 //
-#include <stdio.h>
-#include <random>
-#include <time.h>
-#include <algorithm>
-#include <functional>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 // https://blog.csdn.net/weixin_43919932/article/details/119994136
 
@@ -31,7 +11,12 @@ using namespace std;
 
 // https://www.cnblogs.com/jiading/p/11653911.html
 
+#include "headers.h"
 
+#include <random> //
+
+namespace // === compiling unit namespace start
+{
 
 void fun()
 {
@@ -39,6 +24,8 @@ void fun()
     std::cout << "time:" << (unsigned int)time(nullptr) << std::endl;
     std::cout << "random:" << rand() << std::endl;
 }
+
+} // === compiling unit namespace end
 
 void random_2_main()
 {
@@ -49,7 +36,6 @@ void random_2_main()
         fun();
     }
     
-
     std::random_device rd;
     cout << "random:" << rd() << endl;
     cout << "random:" << rd() << endl;
@@ -66,14 +52,11 @@ void random_2_main()
 
     auto rnd = std::bind(dist, mt);
 
-
     cout << rnd() <<endl;
-
 
     std::mt19937 mt2(rd2());
     std::uniform_int_distribution<int> ddd(-10, 10);
     auto rrr = std::bind(ddd, mt2);
     cout << rrr() << endl;
-
 
 }

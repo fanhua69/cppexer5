@@ -4,25 +4,13 @@
 //
 //  Created by hua fan on 2024-01-29.
 //
-#include <stdio.h>
-#include <typeindex>
-#include <memory>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void capture_value_initialization_main()
 {
@@ -32,11 +20,8 @@ void capture_value_initialization_main()
 
     cout << calc(112) << endl;
 
-
     std::type_index a = typeid(int);
     cout << a.name() << endl;
     cout << a.hash_code() << endl;
-
-
 
 }

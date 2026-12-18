@@ -1,20 +1,9 @@
-#include <stdio.h>
-#include <string>
-#include <utility>
-#include <algorithm>
-#include <iostream>
-#include <vector>
-#include <deque>
-#include <stack>
-#include <list>
-#include <map>
-#include <set>
-#include <unordered_map>
-#include <unordered_set>
-#include <chrono>
-#include "print.h"
+#include "headers.h"
 
-using namespace std;
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void priority_queue_exer1_main()
 {

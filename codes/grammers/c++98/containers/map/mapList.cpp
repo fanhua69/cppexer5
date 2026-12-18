@@ -4,31 +4,13 @@
 //
 //  Created by hua fan on 2023-08-27.
 //
-#include <stdio.h>
-#include <memory>
-#include <chrono>
-#include <map>
-#include <thread>
-#include <iostream>
-#include <queue>
-#include <vector>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
-
-namespace mapList
-{
+#include "headers.h"
 
 using namespace std::chrono;
+
+namespace // === compiling unit namespace start
+{
 
 class Node
 {
@@ -97,7 +79,6 @@ public:
         }
     }
 
-
     void printNodes()
     {
         auto h = _guard;
@@ -122,7 +103,6 @@ public:
             if(n->_next)
                 n->_next->_pre = n->_pre;
         }
-
 
     }
 };
@@ -167,6 +147,7 @@ void checkNodesWithPriorityQueue()
     }
 }
 
+} // === compiling unit namespace end
 
 void mapList_main()
 {
@@ -189,8 +170,5 @@ void mapList_main()
         this_thread::sleep_for(seconds(1));
         checkNodesWithPriorityQueue();
     }
-}
-
-
 }
 

@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-02-09.
 //
-#include <stdio.h>
-#include <mutex>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <iostream>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 struct Employee
 {
@@ -38,6 +25,8 @@ struct Employee
         return ret;
     }
 };
+
+} // === compiling unit namespace end
 
 void search_for_loop_main()
 {

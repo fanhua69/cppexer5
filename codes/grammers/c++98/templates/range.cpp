@@ -4,30 +4,19 @@
 //
 //  Created by hua fan on 2024-01-17.
 //
-#include <stdio.h>
-#include <ranges>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 struct Type
 {
     int *begin();
     int *end();
 };
+
+} // === compiling unit namespace end
 
 void range_main()
 {
@@ -60,14 +49,9 @@ void range_main()
     for(auto i : va)
         cout << i << endl;
 
-
     std::map<int,int> m {{1,11}, {2,12}, {3,13}};
     auto vvv = std::views::values(m) | std::views::take(2);
     for(auto i : vvv)
         cout << i << " , key " << endl;
-
-
-
-
 
 }

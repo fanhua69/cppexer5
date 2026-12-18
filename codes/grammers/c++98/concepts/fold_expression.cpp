@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-01-09.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename First>
 First sum1(First && value)
@@ -40,6 +28,8 @@ First sum2(First&& first, Rest&&... rest)
 {
     return (first + ... + rest);
 }
+
+} // === compiling unit namespace end
 
 void fold_expression_main()
 {

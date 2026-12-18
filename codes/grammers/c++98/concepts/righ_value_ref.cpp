@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-01-31.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 static void ref(int &v)
 {
@@ -47,11 +35,9 @@ void pass(T && v)
     cout << "using static_cast<T&&> :";
     ref(static_cast<T&&>(v));
 
-
-
-
-
 }
+
+} // === compiling unit namespace end
 
 void righ_value_ref_main()
 {

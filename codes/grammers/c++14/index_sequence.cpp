@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-03-30.
 //
-#include <stdio.h>
-#include <array>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template<typename T, T ... ints>
 void ppp(std::integer_sequence<T, ints...> n)
@@ -42,6 +29,8 @@ void ppp()
     }
 }
 
+} // === compiling unit namespace end
+
 void index_sequence_main()
 {
    ppp(std::make_integer_sequence<unsigned, 9>{});
@@ -59,8 +48,6 @@ void index_sequence_main()
    cout << i << endl;
    int ii = get<0> (t);
    cout << ii << endl;
-
-
 
 }
 

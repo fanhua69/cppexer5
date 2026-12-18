@@ -4,30 +4,21 @@
 //
 //  Created by hua fan on 2024-01-10.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 // Fold Expression c++17
+
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
 template <typename  ...Args>
 auto Output2(int a, Args... args)
 {
     return (args + ... + a);
 }
+
+} // === compiling unit namespace end
 
 void variadic_template_3_main()
 {

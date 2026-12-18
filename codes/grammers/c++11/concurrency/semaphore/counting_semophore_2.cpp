@@ -4,26 +4,11 @@
 //
 //  Created by hua fan on 2024-12-14.
 //
-#include <semaphore>
-#include <thread>
-#include <iostream>
-#include <set>
-#include "print.h"
-#include <vector>
-#include <queue>
-#include <map>
-#include <unordered_map>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 std::counting_semaphore semw(1);
 
@@ -62,7 +47,6 @@ vector<int> maxSlidingWindow(vector<int>& nums, int k)
 
     r.push_back(nums[i]);
 
-
     for(int j = 0; j < nums.size() - k ; j ++)
     {
         int cp = k + j;
@@ -83,6 +67,8 @@ vector<int> maxSlidingWindow(vector<int>& nums, int k)
 
 }
 
+} // === compiling unit namespace end
+
 void counting_semophore_2_main()
 {
 
@@ -98,6 +84,5 @@ void counting_semophore_2_main()
     }
 
     maxSlidingWindow(v, 456);
-
 
 }

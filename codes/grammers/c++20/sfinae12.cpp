@@ -4,23 +4,6 @@
 //
 //  Created by hua fan on 2025-10-27.
 //
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 //template <typename Float,
 //          typename = std::enable_if_t<std::is_floating_point_v<Float>>>
@@ -54,6 +37,11 @@ using namespace std;
 //    return a + b;
 //}
 
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
 template<typename T>
 concept rr = std::is_floating_point_v<T> || std::is_integral_v<T>;
 
@@ -65,6 +53,8 @@ concept Addable = requires(T a, T b)
 {
     { a + b} -> std::convertible_to<T>;
 };
+
+} // === compiling unit namespace end
 
 void sfinae12_main()
 {

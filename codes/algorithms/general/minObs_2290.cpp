@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-11-28.
 //
-#include <map>
-#include <vector>
-#include <unordered_map>
-#include "print.h"
-#include <queue>
-#include <iostream>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
     pair<int,int> minDis(map<int, int> &dis, int C)
     {
@@ -71,7 +58,6 @@ using namespace std;
         gw[0] = 0;
         rgw[0] = 0;
 
-
         unordered_map<int, int> td;
         int k = 0, w;
         while(rgw.size() > 0)
@@ -94,9 +80,10 @@ using namespace std;
 
         int K = (R-1) * C + (C-1);
 
-
         return td[K];
     }
+
+} // === compiling unit namespace end
 
 void minObs_2290_main()
 {
@@ -110,8 +97,6 @@ void minObs_2290_main()
     vector<int> c{1,2,3};
     vector<int> d{1,2,3};
 
-
-
     if(!std::greater<>()(a, b))
     {
         cout << "smaller" << endl;
@@ -121,8 +106,6 @@ void minObs_2290_main()
     pq.push({1,2,3});
     pq.push({1,2,3});
     pq.push({1,2,3});
-
-
 
     cout << minimumObstacles(grid) << endl;
 }

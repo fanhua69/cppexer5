@@ -4,28 +4,18 @@
 //
 //  Created by hua fan on 2023-11-11.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 string getName()
 {
     return "aaaa";
 }
+
+} // === compiling unit namespace end
 
 void rvalue_main()
 {

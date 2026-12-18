@@ -4,25 +4,11 @@
 //
 //  Created by hua fan on 2023-12-17.
 //
-#include <stdio.h>
-#include <queue>
-#include <vector>
-#include <iostream>
-#include <string_view>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template<typename Adaptor>
 requires (std::ranges::input_range<typename Adaptor::container_type>)
@@ -41,6 +27,8 @@ void print(std::string_view name, const Adaptor& adaptor)
 
     static_cast<Printer const&> (adaptor).print(name);
 }
+
+} // === compiling unit namespace end
 
 void priority_queue_main()
 {
@@ -72,7 +60,6 @@ void priority_queue_main()
     print("s1:", s1);
     print("s2:", s2);
 
-
     std::priority_queue<int> q2;
     q2.push(1);
     q2.push(3);
@@ -83,7 +70,5 @@ void priority_queue_main()
         cout << q2.top() << endl;
         q2.pop();
         }
-
-
 
 }

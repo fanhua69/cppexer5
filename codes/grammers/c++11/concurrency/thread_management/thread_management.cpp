@@ -4,25 +4,11 @@
 //
 //  Created by hua fan on 2024-11-14.
 //
-#include <thread>
-#include <iostream>
-#include <future>
-#include <chrono>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class Rational
 {
@@ -66,11 +52,12 @@ public:
 
 };
 
+} // === compiling unit namespace end
+
 void thread_management_main()
 {
 
     CCC c;
     c.we();
-
 
 }

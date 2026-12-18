@@ -4,24 +4,13 @@
 //
 //  Created by hua fan on 2025-07-21.
 //
-#include <iostream>
-#include <iterator>
-#include <algorithm>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void inserter_main()
 {
@@ -35,7 +24,6 @@ void inserter_main()
     {
         cout << i << endl;
     }
-    
     
     vector<int> v3;
     std::back_insert_iterator<vector<int>> it3 = std::back_inserter(v3);
@@ -68,25 +56,19 @@ void inserter_main()
     for(auto i : v7)
         cout << " symmetric difference: " << i << endl;
     
-    
     vector<int> v8;
     std::transform(v.begin(), v.end(), std::back_inserter(v8),[](int x) { return x * 2;});
     for(auto i : v8)
         cout << "transfom:" << i << endl;
-    
     
     vector<int> v9(v.size());
     std::transform(v.begin(), v.end(), v8.begin(), v9.begin(), [](int x, int y ) { return x * y;});
     
     vector<int> v10 (v.size());
     
-    
     vector<int> af {1,2,3,4,5,6,6,6,7,8,9};
     auto p = std::adjacent_find(af.begin(), af.end());
     if(p != af.end())
         cout << *p << ", " << *(p+1) << endl;
-    
-    
-    
     
 }

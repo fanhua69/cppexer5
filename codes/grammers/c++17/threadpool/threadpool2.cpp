@@ -4,30 +4,8 @@
 //
 //  Created by hua fan on 2025-09-11.
 //
-#include <iostream>
-#include <vector>
-#include <queue>
-#include <functional>
-#include <thread>
-#include <future>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 //
-
 
 //
 
@@ -35,8 +13,11 @@ using namespace std;
 //E total elements
 //time complexity = O(logN)*E
 
-namespace
+#include "headers.h"
+
+namespace // === compiling unit namespace start
 {
+
 class ThreadPool
 {
 public:
@@ -58,7 +39,6 @@ public:
         }
     }
     
-    
     template<typename F, typename ...Args>
     auto enqueue(F&& func, Args...args)->std::future<typename std::invoke_result_t<F,Args...>>
     {
@@ -76,7 +56,6 @@ public:
         cv.notify_one();
         return res;
     }
-
 
     void shutdown()
     {
@@ -136,11 +115,8 @@ protected:
     std::mutex m_mt;
 };
 
-
 std::mutex m_outmt;
 ThreadPool pool(3);
-
-}
 
 struct func
 {
@@ -159,6 +135,8 @@ int func(int a, int b)
     cout << "Job : " << a << endl;
     return a+b;
 }
+
+} // === compiling unit namespace end
 
 void threadpool2_main()
 {

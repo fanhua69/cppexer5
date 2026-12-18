@@ -4,28 +4,10 @@
 //
 //  Created by hua fan on 2025-10-24.
 //
-#include <deque>
-#include <vector>
-#include <atomic>
-#include <optional>
-#include <thread>
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
 
 template <typename T>
@@ -82,7 +64,6 @@ public:
         return (tail - head + m_capacity) & (m_capacity - 1);
     }
     
-    
 protected:
     std::vector<T> m_queue;
     atomic<int> m_head;
@@ -90,7 +71,7 @@ protected:
     int m_capacity;
 };
 
-}
+} // === compiling unit namespace end
 
 void sfinae_lock_free_queue_main()
 {

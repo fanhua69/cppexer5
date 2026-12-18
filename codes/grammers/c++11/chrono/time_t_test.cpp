@@ -4,27 +4,13 @@
 //
 //  Created by hua fan on 2023-08-21.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <time.h>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
 #define __STDC_WANT_LIB_EXT1__ 1
 
+namespace // === compiling unit namespace start
+{
 
 void time_t_test()
 {
@@ -32,7 +18,6 @@ void time_t_test()
     time(&a);
 
     cout << ctime(&a) << endl;
-
 
     for(int i = 0; i< 2009119999; i++)
     {
@@ -43,8 +28,9 @@ void time_t_test()
     time(&b);
     cout << "seconds: " << b - a << endl;
 
-
 }
+
+} // === compiling unit namespace end
 
 void time_t_test_main()
 {

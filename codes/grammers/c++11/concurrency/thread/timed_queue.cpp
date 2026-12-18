@@ -4,34 +4,16 @@
 //
 //  Created by hua fan on 2023-08-25.
 //
-#include <stdio.h>
-#include <chrono>
-#include <memory>
-#include <thread>
-#include <iostream>
-#include <mutex>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
 using namespace std::chrono;
 
+namespace // === compiling unit namespace start
+{
+
 std::mutex g_dlMutex;
 std::mutex g_coutMutex;
-
-namespace timed_queue
-{
 
 class node
 {
@@ -78,7 +60,6 @@ public:
 
 dataList g_dl;
 
-
 void printList()
 {
     lock_guard<mutex> g(g_coutMutex);
@@ -110,7 +91,6 @@ void addNodeThread()
         this_thread::sleep_for(milliseconds(1000));
     }
 }
-
 
 void deleteNode(shared_ptr<node> &dn)
 {
@@ -146,7 +126,6 @@ void deleteNode(shared_ptr<node> &dn)
 void checkList(dataList &dl)
 {
 
-
     shared_ptr<node> h = dl._head;
     while(h)
     {
@@ -171,7 +150,6 @@ void checkList(dataList &dl)
 void deleteThread()
 {
 
-
     while(true)
     {
         this_thread::sleep_for(milliseconds(5200));
@@ -181,15 +159,15 @@ void deleteThread()
     }
 }
 
-void timedQueue_main()
+} // === compiling unit namespace end
+
+void timed_queue_main()
 {
     thread t1(&addNodeThread);
     thread t2(&deleteThread);
 
     t1.join();
     t2.join();
-
-}
 
 }
 

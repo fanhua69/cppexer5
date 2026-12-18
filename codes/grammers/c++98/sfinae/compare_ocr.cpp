@@ -4,26 +4,14 @@
 //
 //  Created by hua fan on 2025-10-29.
 //
-#include <iostream>
-#include <cctype>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 // Helper: read a number starting at s[pos], update pos to the next char after the number
+
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
 int readNumber(const string &s, size_t &pos)
 {
     int num = 0;
@@ -175,6 +163,8 @@ bool matchStrings2(const string&s1, const string &s2)
     return rest1 == rest2;
 }
 
+} // === compiling unit namespace end
+
 void compare_ocr_main()
 {
     cout << boolalpha;
@@ -189,8 +179,4 @@ void compare_ocr_main()
     cout << matchStrings2("20Z", "10A9E") << endl; // false
     cout << matchStrings2("20", "10") << endl; // false
     
-    
-    
-    
-
 }

@@ -4,24 +4,13 @@
 //
 //  Created by hua fan on 2024-01-25.
 //
-#include <stdio.h>
-#include <iomanip>
-#include <string>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void view_quoted_main()
 {

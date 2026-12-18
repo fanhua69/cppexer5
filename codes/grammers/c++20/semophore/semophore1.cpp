@@ -4,27 +4,11 @@
 //
 //  Created by hua fan on 2025-09-08.
 //
-#include <iostream>
-#include <thread>
-#include <semaphore>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace {
+namespace // === compiling unit namespace start
+{
 
 std::counting_semaphore<3> sem(3);
 int printer = 13;
@@ -52,8 +36,8 @@ void user(int i)
     }
 }
 
-}
-    
+} // === compiling unit namespace end
+
 void semophore1_main()
 {
     std::vector<thread> vt(3);

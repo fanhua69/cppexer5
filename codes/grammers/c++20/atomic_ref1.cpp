@@ -4,26 +4,13 @@
 //
 //  Created by hua fan on 2025-09-10.
 //
-#include <iostream>
-#include <atomic>
-#include <thread>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <memory>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void atomic_ref1_main()
 {
@@ -69,6 +56,5 @@ void atomic_ref1_main()
     
     std::unique_ptr<int, freedeleter> ppp (new int(10));
     std::shared_ptr<int> ppp3(new int (10), deleter);
-    
     
 }

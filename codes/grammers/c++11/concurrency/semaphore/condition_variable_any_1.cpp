@@ -4,26 +4,11 @@
 //
 //  Created by hua fan on 2024-01-27.
 //
-#include <stdio.h>
-#include <iostream>
-#include <thread>
-#include <mutex>
-#include <condition_variable>
-#include <chrono>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 std::mutex mtx;
 std::condition_variable_any cv;
@@ -37,6 +22,8 @@ void worker_thread()
 
     std::cout << "Worker thread is processing data. \n";
 }
+
+} // === compiling unit namespace end
 
 void condition_variable_any_1_main()
 {
@@ -55,7 +42,6 @@ void condition_variable_any_1_main()
     cv.notify_one();
 
     std::cout << " noted once  ... " << std::endl;
-
 
     {
         //std::lock_guard<std::mutex> lock(mtx);

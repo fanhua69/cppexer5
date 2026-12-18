@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2023-11-10.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <class ... Args>
 auto adds(Args ... args)
@@ -47,6 +35,8 @@ auto f3(int num, Ts... args)
 {
     return (num - ... - args);
 }
+
+} // === compiling unit namespace end
 
 void variadic_template_variadicTemplate_main()
 {

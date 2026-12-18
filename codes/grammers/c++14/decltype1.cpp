@@ -4,30 +4,11 @@
 //
 //  Created by hua fan on 2025-09-05.
 //
-#include <iostream>
-#include <numeric>
-#include <random>
-#include <functional>
-#include <iomanip>
-#include <sstream>
-#include <variant>
-#include <optional>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template<typename... Args>
 void test(Args&&... args)
@@ -88,6 +69,8 @@ void func2(T t)
         t.push_back(0);
 }
 
+} // === compiling unit namespace end
+
 void decltype1_main()
 {
 
@@ -95,7 +78,6 @@ void decltype1_main()
     vector <vector<int>> v2(10, vector<int>(10));
     std::vector v3(10, std::vector(10, 0));
     vector<vector<int>> v4;
-    
     
     vector<int> a = {1,23,3};
     vector a1{1,2,3};
@@ -125,9 +107,7 @@ void decltype1_main()
     if (t.value() == 20)
         cout << "20000" << endl;
         
-    
     if ( t!=nullopt)
         cout << "not nullopt" << endl;
-    
     
 }

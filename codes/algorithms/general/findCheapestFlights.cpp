@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-12-06.
 //
-#include <vector>
-#include <queue>
-#include <utility>
-#include "print.h"
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template<typename T, typename Container=std::deque<T> >
 class iterable_queue : public std::queue<T,Container>
@@ -77,6 +64,8 @@ int findCheapestPrice(int n, vector<vector<int>>& flights, int src, int dst, int
         return cost[dst] == (int)(1e9) ? -1 : cost[dst];
 }
 
+} // === compiling unit namespace end
+
 void findCheapestFlights_main()
 {
     int n = 5;
@@ -103,7 +92,5 @@ void findCheapestFlights_main()
     const string &ss = s;
     cout << typeid(std::decay<decltype(ss)>::type).name() << endl;
     cout << std::is_same_v<decltype(ss), const string&> << endl;
-
-
 
 }

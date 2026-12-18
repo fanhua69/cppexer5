@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-01-30.
 //
-#include <stdio.h>
-#include <memory>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class testSharedPtr
 {
@@ -37,6 +24,8 @@ public:
         m_wp = m_ptr;
     }
 };
+
+} // === compiling unit namespace end
 
 void shared_ptr_main()
 {
@@ -54,6 +43,5 @@ void shared_ptr_main()
     if(!ppp2)    {
         cout << " NULL ptr" << endl;
     }
-
 
 }

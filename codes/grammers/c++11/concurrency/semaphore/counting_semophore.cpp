@@ -4,29 +4,14 @@
 //
 //  Created by hua fan on 2024-01-03.
 //
-#include <stdio.h>
-#include <semaphore>
-#include <list>
-#include <thread>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 static std::counting_semaphore<1> g_semaphore(0);
 static std::list<int> g_data;
-
 
 static std::mutex g_mutex_cout;
 static std::mutex g_mutex_data;
@@ -63,6 +48,8 @@ static void completeWork()
         }
     }
 }
+
+} // === compiling unit namespace end
 
 void counting_semophore_main()
 {

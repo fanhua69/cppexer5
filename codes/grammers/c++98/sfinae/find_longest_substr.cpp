@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2025-10-30.
 //
-#include <iostream>
-#include <map>
-#include <vector>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 size_t find_longest_substr(const string &s1)
 {
@@ -47,6 +35,8 @@ size_t find_longest_substr(const string &s1)
     
     return ml;
 }
+
+} // === compiling unit namespace end
 
 void find_longest_substr_main()
 {

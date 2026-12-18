@@ -4,24 +4,13 @@
 //
 //  Created by hua fan on 2024-01-11.
 //
-#include <stdio.h>
-#include <utility>
-#include <array>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void template_argument_deduction_main()
 {
@@ -35,7 +24,6 @@ void template_argument_deduction_main()
     cout << p3.first << ", " << p3.second<< endl;
     cout << p4->first << ", " << p4->second<< endl;
 
-
     std::array <int, 3> arr{1,2,3};
     constexpr int n = 10;
     std::array <double, n>  arr4;
@@ -44,15 +32,12 @@ void template_argument_deduction_main()
     for (auto i : a5)
         cout << i << endl;
 
-
     constexpr auto str = std::to_array("abd");
     for(auto i : str)
         cout << i << endl;
 
-
     constexpr auto str2 = std::to_array<double>({1,2,3});
     for(auto i : str2)
         cout << i << endl;
-
 
 }

@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-01-29.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 enum class new_num: unsigned int
 {
@@ -36,6 +24,8 @@ std::ostream & operator << (typename std::enable_if<std::is_enum<T>::value, std:
 {
     return stream << static_cast<typename std::underlying_type<T>::type>(e) << endl;
 }
+
+} // === compiling unit namespace end
 
 void strong_named_enum_main()
 {
@@ -54,7 +44,5 @@ void strong_named_enum_main()
     }
 
     cout <<  b  << endl;
-
-    
 
 }

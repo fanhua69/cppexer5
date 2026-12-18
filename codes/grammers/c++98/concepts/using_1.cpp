@@ -4,25 +4,13 @@
 //
 //  Created by hua fan on 2024-02-17.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 // https://www.xinbaoku.com/archive/6yaDu1ad.html
+
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 typedef unsigned int uint_t;
 
@@ -51,6 +39,8 @@ using str_map_t = std::map<string, Val>;
 using uint_t_u = unsigned int ;
 using map_int_tt = std::map<string,int>;
 
+} // === compiling unit namespace end
+
 void using_1_main()
 {
     uint_t a;
@@ -61,6 +51,5 @@ void using_1_main()
     str_map_t<int> mm;
     mm["12"]=111;
     cout << mm["12"] << endl;
-
 
 }

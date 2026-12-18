@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2025-10-21.
 //
-#include <iostream>
-#include <unordered_map>
-#include <vector>
-#include <map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void process_pair(unordered_map<int, string> &m, std::string_view pd)
 {
@@ -32,6 +20,8 @@ void process_pair(unordered_map<int, string> &m, std::string_view pd)
         m[stoi(key)] = value;
     }
 }
+
+} // === compiling unit namespace end
 
 void decode_fix_main()
 {

@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2024-01-20.
 //
-#include <stdio.h>
-#include <ranges>
-#include <algorithm>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 struct Space
 {
@@ -57,6 +44,8 @@ struct five
 
 };
 
+} // === compiling unit namespace end
+
 void range4_main()
 {
     const char * codingriji = "subscribed to my wechat official account codingriji";
@@ -82,7 +71,6 @@ void range4_main()
     auto [temp1, sum] = std::ranges::for_each(myVec, Sum{});
     cout << *temp1 << endl;
     cout << "Sum: " << sum.sum << '\n';
-
 
     auto [tmp2, sum2] = std::ranges::for_each(std::begin(myVec), NegativeNumber{},Sum{});
     std::cout << "Sum: " << sum2.sum << '\n';

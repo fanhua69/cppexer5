@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2023-08-24.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void pointertest()
 {
@@ -31,11 +19,12 @@ void pointertest()
 
     cout << i << endl;
 
-
     const int a = 3;
     const int *p2 = &a;
 
 }
+
+} // === compiling unit namespace end
 
 void constpointer_main()
 {

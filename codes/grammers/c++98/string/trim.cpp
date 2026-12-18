@@ -4,23 +4,13 @@
 //
 //  Created by hua fan on 2024-05-05.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void trim_main()
 {
@@ -30,8 +20,6 @@ void trim_main()
     s.erase(0, s.find_first_not_of(' '));
 
     cout <<":" << s << ":" << endl;
-
-
 
     for (int i = 0; i < 10; i++)
     {

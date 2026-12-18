@@ -4,32 +4,12 @@
 //
 //  Created by hua fan on 2025-09-13.
 //
-#include <iostream>
-#include <thread>
-#include <functional>
-#include <future>
-#include <vector>
-#include <queue>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
 using namespace std::chrono_literals;
 
-
-namespace
+namespace // === compiling unit namespace start
 {
 
 class ThreadPool
@@ -140,7 +120,7 @@ int add(int a, int b)
     return a + b;
 }
 
-}
+} // === compiling unit namespace end
 
 void threadpool4_main()
 {
@@ -154,7 +134,6 @@ void threadpool4_main()
     std::future<int> f1 = p.get_future();
     shared_future<int> f = f1.share();
 
-    
     while(!res.empty())
     {
         res.erase(
@@ -172,6 +151,5 @@ void threadpool4_main()
 
         std::this_thread::sleep_for(1ms);
     }
-    
     
 }

@@ -4,32 +4,13 @@
 //
 //  Created by hua fan on 2024-01-27.
 //
-#include <stdio.h>
-#include <semaphore>
-#include <string>
-#include <vector>
-#include <thread>
-#include <random>
-#include <shared_mutex>
-#include <mutex>
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 // Parking Lot
 
+#include "headers.h"
 
+namespace // === compiling unit namespace start
+{
 
 std::deque<std::string> cars_in_parking_lot;
 int parking_lot_size = 5;
@@ -115,6 +96,8 @@ void parking_lot()
         }
     }
 }
+
+} // === compiling unit namespace end
 
 void semaphore_main()
 {

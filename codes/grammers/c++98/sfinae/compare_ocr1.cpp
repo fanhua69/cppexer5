@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2025-10-30.
 //
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void expand_ocr(const string &s, size_t pos, string &se)
 {
@@ -68,6 +56,8 @@ bool compare_ocr(const string &s1, const string &s2)
     }
     return true;
 }
+
+} // === compiling unit namespace end
 
 void compare_ocr1_main()
 {

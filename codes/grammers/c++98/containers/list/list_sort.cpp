@@ -4,28 +4,17 @@
 //
 //  Created by hua fan on 2024-02-11.
 //
-#include <stdio.h>
-#include <list>
-#include <algorithm>
-#include "print.h"
-#include <vector>
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void list_sort_main()
 {
     std::list<int> a {1,2,3,4,5};
-
 
     //std::sort(a.begin(), a.end()); //compiling errors
     std::list<int> b{1,2,3,4,5};
@@ -33,7 +22,6 @@ void list_sort_main()
     std::vector <int> s {1,2,3};
     sort(s.begin(), s.end());
 //    std::remove(b.begin(), b.end(), 2);
-
 
     std::string s2 = "1234567";
     auto n = s2.find_first_of("988" );
@@ -54,11 +42,9 @@ void list_sort_main()
     string ss = s2.substr(2,3);
     cout << ss << endl;
 
-
     tuple <int,int,int> v {1,2,3};
     auto [v1, v2 ,v3] = v;
     printc(v1,v2,v3);
-
 
     printc(s2);
 }

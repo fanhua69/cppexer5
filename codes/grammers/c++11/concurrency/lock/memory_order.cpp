@@ -4,25 +4,11 @@
 //
 //  Created by hua fan on 2024-01-02.
 //
-#include <stdio.h>
-#include <thread>
-#include <mutex>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 std::atomic<int> A = 0;
 std::atomic<int> B = 0;
@@ -45,6 +31,8 @@ void th2()
         }
     }
 }
+
+} // === compiling unit namespace end
 
 void memory_order_main()
 {

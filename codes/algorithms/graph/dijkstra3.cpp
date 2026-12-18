@@ -4,30 +4,14 @@
 //
 //  Created by hua fan on 2025-11-28.
 //
-#include <stdio.h>
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <queue>
-#include "print.h"
-#include <vector>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
-
-using namespace std;
 
 //#include <functional>
 
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
+
     double dijkstra3(vector<vector<pair<int,int>>>& g, int source, int target)
     {
         std::priority_queue<pair<int,int>, vector<pair<int,int>>, greater<>> q;
@@ -60,7 +44,7 @@ namespace
         
     }
 
-}
+} // === compiling unit namespace end
 
 void dijkstra3_main()
 {

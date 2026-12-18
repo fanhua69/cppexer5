@@ -4,23 +4,13 @@
 //
 //  Created by hua fan on 2024-01-20.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
+
+} // === compiling unit namespace end
 
 void grouping_main()
 {
@@ -29,10 +19,5 @@ void grouping_main()
     cout << curCost << endl;
     int m = curCost + 1;
     cout << m << endl;
-
-
-    
-
-
 
 }

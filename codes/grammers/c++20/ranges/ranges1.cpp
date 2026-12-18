@@ -4,24 +4,8 @@
 //
 //  Created by hua fan on 2025-06-13.
 //
-#include <iostream>
-#include <ranges>
-#include <algorithm>
-#include <vector>
-#include "print.h"
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
 using namespace std::ranges;
     

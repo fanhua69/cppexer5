@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2023-09-07.
 //
-#include <stdio.h>
-#include "print.h"
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void stackInit()
 {
@@ -32,9 +20,9 @@ void stackInit()
 
     printc(myStack);
 
-
-
 }
+
+} // === compiling unit namespace end
 
 void stackInil_main()
 {

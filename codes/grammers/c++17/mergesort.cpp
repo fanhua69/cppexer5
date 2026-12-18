@@ -4,26 +4,11 @@
 //
 //  Created by hua fan on 2025-09-11.
 //
-#include <iostream>
-#include <vector>
-#include <queue>
-#include <functional>
-#include <thread>
-#include "print.h"
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 std::vector<int> merge(vector<vector<int>> &arr)
 {
@@ -52,6 +37,8 @@ std::vector<int> merge(vector<vector<int>> &arr)
 
     return res;
 }
+
+} // === compiling unit namespace end
 
 void mergesort_main()
 {

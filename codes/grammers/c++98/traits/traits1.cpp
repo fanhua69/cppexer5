@@ -4,24 +4,11 @@
 //
 //  Created by hua fan on 2025-06-26.
 //
-#include <iostream>
-#include <type_traits>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class trait_class
 {
@@ -39,7 +26,9 @@ public:
     int a;
     int b;
 };
-    
+
+} // === compiling unit namespace end
+
 void traits1_main()
 {
     // Value traits:
@@ -68,10 +57,4 @@ void traits1_main()
     cout << "is invocable r : " << is_invocable_r<void, void()>::value << endl;
     
 }
-
-
-
-
-
-
 

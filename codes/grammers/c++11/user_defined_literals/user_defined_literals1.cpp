@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2025-09-23.
 //
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <vector>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 int operator ""_km(unsigned long long n)
 {
@@ -31,6 +19,8 @@ int operator ""_ton(long double d)
 {
     return d * 1000;
 }
+
+} // === compiling unit namespace end
 
 void user_defined_literals1_main()
 {
@@ -43,7 +33,4 @@ void user_defined_literals1_main()
     int m = 1324.123_ton;
     cout << m << endl;
   
-    
-   
-    
 }

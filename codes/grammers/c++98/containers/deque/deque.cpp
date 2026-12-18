@@ -4,25 +4,11 @@
 //
 //  Created by hua fan on 2023-09-07.
 //
-#include <stdio.h>
-#include <deque>
-#include <string_view>
-#include <iostream>
-#include <numeric>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 void print_container(std::string_view       comment,
                     const std::deque<char> &c)
@@ -34,6 +20,8 @@ void print_container(std::string_view       comment,
 
     std::cout << "}\n";
 }
+
+} // === compiling unit namespace end
 
 void deque_main()
 {

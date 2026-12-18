@@ -4,25 +4,11 @@
 //
 //  Created by hua fan on 2024-11-25.
 //
-#include <string>
-#include <vector>
-#include <fstream>
-#include <iostream>
-#include "print.h"
-#include <sstream>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class teststream
 {
@@ -42,8 +28,9 @@ public:
         string _name;
         int _age;
 
-
 };
+
+} // === compiling unit namespace end
 
 /*
 ostream & operator << (ostream &o, const teststream &t)
@@ -67,7 +54,6 @@ void ifstreamtest_main()
         of.clear();
         size_t s = of.rdstate();
 
-
         if(of.bad())
         {
             cout << "bad file" << endl;
@@ -83,7 +69,6 @@ void ifstreamtest_main()
             cout << "eof " << endl;
         }
 
-
         ios::iostate st;
         of.setstate( ios::badbit | ios::goodbit | ios::failbit | ios::eofbit );
         size_t s3 = of.rdstate();
@@ -95,8 +80,6 @@ void ifstreamtest_main()
         cout << "bad bit:" << ios::badbit << endl;
         cout << "fail bit:" << ios::failbit << endl;
         cout << "eof bit:" << ios::eofbit << endl;
-
-
 
         of.clear();
         {
@@ -123,7 +106,6 @@ void ifstreamtest_main()
 
         cout << "hex:" << hex << showbase << 16 << endl;;
 
-
         of.close();
 
         ifstream iff(path + "mylog.txt", ios::binary);
@@ -131,19 +113,16 @@ void ifstreamtest_main()
         cout << n << endl;
         iff.close();
 
-
         stringstream ss1;
         istringstream ss("234 2342");
         string sss;
         ss >> sss;
         cout << sss << endl;
 
-
     }
 
     teststream t{"asdfasd", 123};
 
     cout << t << endl;
-
 
 }

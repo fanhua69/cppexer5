@@ -4,30 +4,12 @@
 //
 //  Created by hua fan on 2025-09-13.
 //
-#include <iostream>
-#include <vector>
-#include <thread>
-#include <queue>
-#include <future>
-#include <functional>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
+
 class ThreadPool
 {
 public:
@@ -135,7 +117,6 @@ protected:
     bool m_projectdone = false;
 };
 
-
 //ThreadPool pool(5);
 std::mutex g_mt;
 
@@ -150,7 +131,7 @@ int add(int a, int b)
     return a + b;
 }
 
-}
+} // === compiling unit namespace end
 
 void threadpool3_main()
 {

@@ -4,29 +4,11 @@
 //
 //  Created by hua fan on 2025-10-24.
 //
-#include <algorithm>
-#include <numeric>
-#include <type_traits>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <iostream>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
-
 
 template <typename T>
 requires std::is_integral_v<T> or std::is_floating_point_v<T>
@@ -46,8 +28,7 @@ void foo2(T t)
     std::sort(t.begin(), t.end());
 }
 
-
-}
+} // === compiling unit namespace end
 
 void concepts11_main()
 {

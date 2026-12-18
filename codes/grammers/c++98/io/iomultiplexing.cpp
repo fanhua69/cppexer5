@@ -4,36 +4,19 @@
 //
 //  Created by hua fan on 2025-01-11.
 //
-#include <iostream>
-#include <sys/types.h>
-#include <sys/event.h>
-#include <sys/time.h>
-#include <unistd.h>
-#include <fcntl.h>
-#include <netinet/in.h>
-#include <cstring>
-#include <arpa/inet.h>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+#include <unistd.h>  // read close
+#include <sys/socket.h>  // socket bind listen accept socklen_t
+#include <netinet/in.h>  // sockaddr_in
+#include <arpa/inet.h>  // htons
+#include <sys/event.h>  // kqueue kevent EVFILT_READ EV_ADD EV_ERROR
 
 #define PORT 8080
 #define MAX_EVENTS 10
 
-int iomultiplexing_main()
+void iomultiplexing_main()
 {
     int server_fd, client_fd;
     struct sockaddr_in address{};
@@ -44,21 +27,21 @@ int iomultiplexing_main()
     server_fd = socket(AF_INET, SOCK_STREAM, 0);
     if (server_fd == 0) {
         perror("Socket failed");
-        return 1;
+        return ;
     }
 
     address.sin_family = AF_INET;
     address.sin_addr.s_addr = INADDR_ANY;
     address.sin_port = htons(PORT);
 
-    if (bind(server_fd, (struct sockaddr*)&address, sizeof(address)) < 0) {
+    if (::bind(server_fd, (struct sockaddr*)&address, sizeof(address)) < 0) {
         perror("Bind failed");
-        return 1;
+        return ;
     }
 
     if (listen(server_fd, 3) < 0) {
         perror("Listen failed");
-        return 1;
+        return;
     }
 
     std::cout << "Listening on port " << PORT << std::endl;
@@ -67,7 +50,7 @@ int iomultiplexing_main()
     kq = kqueue();
     if (kq == -1) {
         perror("kqueue failed");
-        return 1;
+        return ;
     }
 
     // Register the server socket with kqueue
@@ -78,7 +61,7 @@ int iomultiplexing_main()
         int event_count = kevent(kq, change_list, 1, event_list, MAX_EVENTS, nullptr);
         if (event_count < 0) {
             perror("kevent failed");
-            return 1;
+            return;
         }
 
         for (int i = 0; i < event_count; ++i) {
@@ -118,5 +101,4 @@ int iomultiplexing_main()
     }
 
     close(server_fd);
-    return 0;
 }

@@ -4,26 +4,11 @@
 //
 //  Created by hua fan on 2024-01-17.
 //
-#include <iomanip>
-#include <stdio.h>
-#include <ranges>
-#include <string_view>
-#include <iostream>
-#include <string>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class SomeData
 {
@@ -38,6 +23,8 @@ SomeData Foo()
 {
     return SomeData();
 }
+
+} // === compiling unit namespace end
 
 void std_views_split_main()
 {

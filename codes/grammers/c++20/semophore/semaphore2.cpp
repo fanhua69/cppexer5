@@ -4,32 +4,13 @@
 //
 //  Created by hua fan on 2025-10-02.
 //
-#include <iostream>
-#include <semaphore>
-#include <thread>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <vector>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 //#include <chrono>
 
+#include "headers.h"
 
-
-
-namespace {
+namespace // === compiling unit namespace start
+{
 
 std::counting_semaphore<5> sem(3);
 
@@ -40,17 +21,15 @@ void worker(int id) {
     sem.release();
 }
 
-
 class ttt
 {
 public:
     inline static int n = 0;
 };
 
+} // === compiling unit namespace end
+
  // int ttt:n = 1; cause redefinition
-
-
-}
 
 void semaphore2_main()
 {
@@ -67,7 +46,6 @@ void semaphore2_main()
         cout << "Exception!\n";
     }
 
-    
     vector<thread> ts;
     for (int i = 0; i < 10; i++) { // 10 线程抢 5 个资源
         ts.emplace_back(worker, i);

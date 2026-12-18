@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2023-12-30.
 //
-#include <stdio.h>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class TTT
 {
@@ -47,7 +35,6 @@ class TTT
             c = 40;
         }
         int c= 0;
-
 
         TTT & operator = (const TTT & t)
         {
@@ -78,6 +65,8 @@ TTT getTTT()
     t.c = 1234;
     return t;
 }
+
+} // === compiling unit namespace end
 
 void move_constructor_main()
 {

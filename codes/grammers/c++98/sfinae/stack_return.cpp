@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2025-10-30.
 //
-#include <iostream>
-#include <vector>
-#include "print.h"
-#include <list>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 bool isPowerOf2(unsigned int N)
 {
@@ -40,6 +28,8 @@ std::vector<unsigned int > splitN(unsigned int N)
     }
     return r;
 }
+
+} // === compiling unit namespace end
 
 void stack_return_main()
 {

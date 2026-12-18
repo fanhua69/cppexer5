@@ -4,25 +4,11 @@
 //
 //  Created by hua fan on 2024-01-28.
 //
-#include <stdio.h>
-#include <condition_variable>
-#include <chrono>
-#include <thread>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 std::condition_variable cond3;
 std::mutex mutex_cond;
@@ -69,6 +55,8 @@ void cond_thread3()
     cout << "Thread 3 got notification  3 " << endl;
 }
 
+} // === compiling unit namespace end
+
 void conditional_variable_3_main()
 {
     std::thread t1(cond_thread1);
@@ -78,6 +66,5 @@ void conditional_variable_3_main()
     t1.join();
     t2.join();
     t3.join();
-
 
 }

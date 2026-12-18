@@ -4,31 +4,13 @@
 //
 //  Created by hua fan on 2025-01-01.
 //
-#include <iostream>
-#include <string>
-#include <map>
-#include <algorithm>
-#include <vector>
-#include <utility>
-#include <future>
-#include <thread>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <unordered_set>
-#include "print.h"
-#include <list>
-
-using namespace std;
 
 // Example program
 
+#include "headers.h"
 
-
-
+namespace // === compiling unit namespace start
+{
 
 void tt(promise<int> &p)
 {
@@ -42,7 +24,9 @@ void gf(future<int> &f)
     cout << f.get() << endl;
 }
 
-int promise_2_main()
+} // === compiling unit namespace end
+
+void promise_2_main()
 {
     std::promise<int> a;
     auto f = a.get_future();
@@ -52,6 +36,4 @@ int promise_2_main()
     t.join();
     t2.join();
 
-     
-    return 0;
 }

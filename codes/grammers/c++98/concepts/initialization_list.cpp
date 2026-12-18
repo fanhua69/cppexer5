@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2024-01-28.
 //
-#include <stdio.h>
-#include <vector>
-#include <iostream>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 class fooi
 {
@@ -29,6 +17,8 @@ class fooi
         {
         }
 };
+
+} // === compiling unit namespace end
 
 void initialization_list_main()
 {

@@ -4,25 +4,10 @@
 //
 //  Created by hua fan on 2023-08-23.
 //
-#include <stdio.h>
-#include "print.h"
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include <list>
 
-using namespace std;
+#include "headers.h"
 
-namespace
+namespace // === compiling unit namespace start
 {
 
 int partition (vector<int> &data, int low, int hi)
@@ -52,7 +37,7 @@ void quicksort(vector<int> &data, int f, int t)
     }
 }
 
-}
+} // === compiling unit namespace end
 
 void quicksort_main()
 {

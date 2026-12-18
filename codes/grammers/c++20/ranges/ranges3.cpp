@@ -4,25 +4,13 @@
 //
 //  Created by hua fan on 2025-09-09.
 //
-#include <concepts>
-#include <span>
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+#include <span> //
+
+namespace // === compiling unit namespace start
+{
 
 template <typename T>
 concept intdata = requires (T t)
@@ -45,6 +33,8 @@ void printa(span<const int> s)
     cout << s.size() << endl;
     cout << s.size_bytes() << endl;
 }
+
+} // === compiling unit namespace end
 
 void ranges3_main()
 {

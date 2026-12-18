@@ -4,23 +4,11 @@
 //
 //  Created by hua fan on 2025-10-21.
 //
-#include <iostream>
-#include <vector>
-#include <map>
-#include <unordered_map>
-#include <set>
-#include <stdio.h>
-#include <algorithm>
-#include <chrono>
-#include <deque>
-#include <stack>
-#include <string>
-#include <utility>
-#include <unordered_set>
-#include "print.h"
-#include <list>
 
-using namespace std;
+#include "headers.h"
+
+namespace // === compiling unit namespace start
+{
 
 template <typename T>
 struct Printer
@@ -53,6 +41,8 @@ auto fooo(T t) ->decltype(t.size(), std::declval<T>())
     return t;
 }
 
+} // === compiling unit namespace end
+
 void template_specialization_main()
 {
     Printer<int>::print(123.123);
@@ -65,5 +55,4 @@ void template_specialization_main()
     vector<int> v;
     fooo(v);
 
-    
 }
