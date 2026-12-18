@@ -5,26 +5,25 @@
 
 #include "headers.h"
 
+#include "my_timer.h"  // TimerClock
+
 // === scp declarations start
-void pack_main();
+void test_main();
 // === scp declarations end
 
 int main(int argc, const char * argv[])
 {
-    std::chrono::system_clock::time_point t1 = std::chrono::system_clock::now();
-    time_t tt1 = std::chrono::system_clock::to_time_t(t1);
+    TimerClock timer;
     print_thick_line();
-    cout << "Start Time: " << std::ctime(&tt1);
+    cout << "Start Time: " << timer.start_time_str();
     print_thin_line();
-    
-    pack_main();
+
+    test_main();
 
     cout << endl;
     print_thin_line();
-    std::chrono::system_clock::time_point t2 = std::chrono::system_clock::now();
-    time_t tt2 = std::chrono::system_clock::to_time_t(t2);
-    cout << "End  Time :" << std::ctime(&tt2);
-    cout << "Cost Time :" << duration_cast<std::chrono::milliseconds>(t2 - t1)  << endl;
+    cout << "End  Time :" << timer.now_time_str();
+    cout << "Cost Time :" << timer.get_milliseconds() << " ms" << endl;
     print_thick_line();
     return 0;
 }
